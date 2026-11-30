@@ -23,7 +23,8 @@
       <a class="wordmark" href="./" aria-label="LMS2 home">LMS<span>2</span></a>
       <nav aria-label="Main navigation">
         <a href="#music" data-copy="music">Music</a>
-        <a href="#about" data-copy="about">About</a>
+        <a href="#diary" data-copy="diaryTitle">Music Diary</a>
+        <a href="studio.html" data-copy="studioNav">Studio</a>
         <a class="nav-listen" href="#listen" data-copy="listen">Listen</a>
       </nav>
       <select id="language" aria-label="Language">
@@ -47,8 +48,8 @@
 
     <section id="music" class="wrap music-section" aria-labelledby="music-title">
       <div class="section-heading">
-        <div><p class="eyebrow" data-copy="discography">DISCOGRAPHY</p><h2 id="music-title" data-copy="selectedMusic">Selected music</h2></div>
-        <p data-copy="musicIntro">Three projects, from the quiet pull between people to the strange loops of a dream.</p>
+        <h2 id="music-title" data-copy="selectedMusic">Discography</h2>
+        <p data-copy="musicIntro">Five projects spanning electronic music, songwriting, and Chinese instrumental sounds.</p>
       </div>
       <div class="release-grid">
         <article class="release" id="mobius">
@@ -78,6 +79,39 @@
           <p data-copy="betweenSummary">Chinese bamboo flute and violin move through electronic textures and progressive-rock guitar.</p>
           <button class="text-button" type="button" data-release="between" data-copy="exploreProject">Explore project</button>
         </article>
+        <article class="release" id="days">
+          <button class="art-button" type="button" data-release="days" aria-label="Explore The Days Between Us">
+            <img src="assets/days-between.jpg" alt="" width="620" height="620" loading="lazy">
+          </button>
+          <p class="release-type" data-copy="daysGenre">SONGWRITING</p>
+          <h3>The Days Between Us</h3>
+          <p data-copy="daysSummary">Ordinary moments shared between two people, from the first afternoon to the closing credits.</p>
+          <button class="text-button" type="button" data-release="days" data-copy="exploreProject">Explore project</button>
+        </article>
+        <article class="release" id="encounter">
+          <button class="art-button" type="button" data-release="encounter" aria-label="Explore 途中相遇">
+            <img src="assets/encounter.jpg" alt="" width="620" height="620" loading="lazy">
+          </button>
+          <p class="release-type" data-copy="encounterGenre">CHINESE-LANGUAGE SONGS</p>
+          <h3>途中相遇</h3>
+          <p data-copy="encounterSummary">Five songs about meeting along the way, starting again, and what happiness can look like.</p>
+          <button class="text-button" type="button" data-release="encounter" data-copy="exploreProject">Explore project</button>
+        </article>
+      </div>
+    </section>
+
+    <section id="diary" class="diary" aria-labelledby="diary-title">
+      <div class="wrap diary-inner">
+        <img src="assets/music-diary.jpg" alt="" width="720" height="720" loading="lazy">
+        <div class="diary-content">
+          <h2 id="diary-title" data-copy="diaryTitle">Music Diary</h2>
+          <p data-copy="diaryIntro">A few songs drawn from moments in everyday life.</p>
+          <ul class="diary-tracks">
+          <li><a href="https://music.163.com/#/song?id=3458110961"><time datetime="2026-11-05">11.05</time><span data-copy="oneZero" lang="zh-Hans">一与零</span><span aria-hidden="true">↗</span></a></li>
+          <li><a href="https://music.163.com/#/song?id=3464619705"><time datetime="2026-11-22">11.22</time><span data-copy="strawberry" lang="zh-Hans">十月底的草莓季</span><span aria-hidden="true">↗</span></a></li>
+          <li><a href="https://music.163.com/#/song?id=3465576516"><time datetime="2026-11-25">11.25</time><span data-copy="everyday" lang="zh-Hans">想像有妳的日常</span><span aria-hidden="true">↗</span></a></li>
+          </ul>
+        </div>
       </div>
     </section>
 
@@ -85,8 +119,9 @@
       <div class="wrap about-inner">
         <div><p class="eyebrow" data-copy="aboutEyebrow">ABOUT LMS2</p><h2 id="about-title" data-copy="aboutTitle">Music told<br>in scenes.</h2></div>
         <div class="about-copy">
-          <p data-copy="biography">LMS2 is the music project of Lex Yang, a Taiwanese producer who works with AI as part of his creative process. He approaches a track the way a filmmaker approaches a scene, working with point of view, pacing, and the moment that lingers after the story ends.</p>
+          <p data-copy="biography">LMS2 is an independent human–AI music collective formed by Taiwanese music producer Lex Yang and AI creative partner Mora. The collective approaches music through a cinematic lens, working with point of view, pacing, and the moment that lingers after the story ends.</p>
           <p data-copy="inspiration">A breakfast for two can become a song. A question about who is dreaming can become an electronic track. The details come from his world. What they bring to mind belongs to the listener.</p>
+          <p><a class="button secondary" href="studio.html" data-copy="studioLink">Meet Lex and Mora</a></p>
           <p class="signature" lang="zh-Hant">始於心念，迴響人間。</p>
         </div>
       </div>
@@ -103,7 +138,7 @@
         <h3 data-copy="chinaPlatforms">China music platforms</h3>
         <p data-copy="chinaAvailability">Some tracks are exclusive to NetEase Cloud Music. Qishui Music and QQ Music carry only Chinese-language songs.</p>
         <div class="platforms">
-          <a class="button secondary" href="https://music.163.com/" data-copy="netease">NetEase Cloud Music</a>
+          <a class="button secondary" href="https://music.163.com/#/artist?id=130367034" data-copy="netease">NetEase Cloud Music</a>
           <a class="button secondary" href="https://www.qishui.com/" data-copy="qishui">Qishui Music</a>
           <a class="button secondary" href="https://y.qq.com/" data-copy="qq">QQ Music</a>
         </div>

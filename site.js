@@ -26,6 +26,40 @@ const releases = {
     ],
     tracks: ["隙 · The Opening", "鏡", "同簷下", "天明之前", "夢有餘", "渡聲"],
   },
+  days: {
+    title: "The Days Between Us",
+    tracks: ["The First Afternoon", "Wild Little Detours", "A Place for Two", "When the Credits Roll", "Out of Step"],
+  },
+  encounter: {
+    title: "途中相遇",
+    tracks: ["山的另一边", "未知的下一页", "重新开始", "途中相遇", "幸福的形状"],
+  },
+};
+
+const neteaseTrackIds = {
+  "The First Afternoon": "3455013563",
+  "Wild Little Detours": "3455567043",
+  "A Place for Two": "3455837758",
+  "When the Credits Roll": "3455990098",
+  "Out of Step": "3456080688",
+  "山的另一边": "3464401783",
+  "未知的下一页": "3464416059",
+  "重新开始": "3464417366",
+  "途中相遇": "3464416670",
+  "幸福的形状": "3464419169",
+  "Strawberry Storm": "3466612850",
+  "Draw the Line": "3454357389",
+  "A Shape of My Own": "3454366760",
+  "The Unwritten Half": "3454368276",
+  "Whole on Either Side": "3454370685",
+  "My Own Gravity": "3454517888",
+  "The Shape of Our Orbit": "3454589581",
+  "隙 · The Opening": "3459385313",
+  "鏡": "3456923254",
+  "同簷下": "3458468236",
+  "天明之前": "3457276704",
+  "夢有餘": "3458059709",
+  "渡聲": "3459391428"
 };
 
 const dialog = document.querySelector("#release-dialog");
@@ -38,10 +72,19 @@ document.querySelectorAll("[data-release]").forEach((button) => {
     trigger = button;
     document.querySelector("#dialog-genre").textContent = button.closest("article").querySelector(".release-type").textContent;
     document.querySelector("#dialog-title").textContent = release.title;
-    document.querySelector("#dialog-description").textContent = localized(release.description, ...release.translatedDescription);
+    document.querySelector("#dialog-description").textContent = release.translatedDescription
+      ? localized(release.description, ...release.translatedDescription)
+      : button.closest("article").querySelector("h3 + p").textContent;
     tracks.replaceChildren(...release.tracks.map((name) => {
       const item = document.createElement("li");
       item.textContent = name;
+      if (neteaseTrackIds[name]) {
+        const link = document.createElement("a");
+        link.href = "https://music.163.com/#/song?id=" + neteaseTrackIds[name];
+        link.textContent = localized("NetEase Cloud Music", ...translations.netease);
+        link.setAttribute("aria-label", link.textContent + " · " + name);
+        item.append(link);
+      }
       return item;
     }));
     dialog.showModal();

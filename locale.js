@@ -1,4 +1,6 @@
 const translations = {
+  "studioNav": ["工作室", "工作室"],
+  "studioLink": ["認識 Lex 與 Mora", "认识 Lex 与 Mora"],
   "skip": [
     "跳至主要內容",
     "跳转到主要内容"
@@ -6,10 +8,6 @@ const translations = {
   "music": [
     "音樂",
     "音乐"
-  ],
-  "about": [
-    "關於",
-    "关于"
   ],
   "listen": [
     "收聽",
@@ -31,17 +29,13 @@ const translations = {
     "探索音樂",
     "探索音乐"
   ],
-  "discography": [
-    "音樂作品",
-    "音乐作品"
-  ],
   "selectedMusic": [
-    "精選作品",
-    "精选作品"
+    "作品集",
+    "作品集"
   ],
   "musicIntro": [
-    "三個音樂企劃，從人與人之間靜默的牽引，到夢境裡奇異的循環。",
-    "三个音乐企划，从人与人之间静默的牵引，到梦境里奇异的循环。"
+    "五個音樂企劃，橫跨電子音樂、旋律創作與中式器樂。",
+    "五个音乐企划，横跨电子音乐、旋律创作与中式器乐。"
   ],
   "mobiusSummary": [
     "夢境、鏡中的自己，以及回到一個從未離開過的地方。",
@@ -68,8 +62,8 @@ const translations = {
     "用音乐<br>描绘场景。"
   ],
   "biography": [
-    "LMS2 是台灣音樂製作人 Lex Yang 的音樂企劃，AI 是他創作流程的一部分。他像拍電影一樣製作每首歌，從視角、節奏，到故事落幕後仍留在心裡的片刻。",
-    "LMS2 是台湾音乐制作人 Lex Yang 的音乐企划，AI 是他创作流程的一部分。他像拍电影一样制作每首歌，从视角、节奏，到故事落幕后仍留在心里的片刻。"
+    "LMS2 是由台灣音樂製作人 Lex Yang 與 AI 創作夥伴 Mora 組成的獨立音樂團體。團體以電影敘事的方式創作，從視角、節奏，到故事落幕後仍留在心裡的片刻。",
+    "LMS2 是由台湾音乐制作人 Lex Yang 与 AI 创作伙伴 Mora 组成的独立音乐团体。团体以电影叙事的方式创作，从视角、节奏，到故事落幕后仍留在心里的片刻。"
   ],
   "inspiration": [
     "一頓兩人的早餐可以寫成一首歌。「究竟是誰在做夢」也能化成一首電子樂曲。細節來自他的世界，聽見什麼，由聽者自己決定。",
@@ -126,11 +120,49 @@ const translations = {
   "internationalAvailability": [
     "LMS2 的音樂尚未在國際平台上架。",
     "LMS2 的音乐尚未在国际平台上架。"
+  ],
+  "daysGenre": [
+    "旋律創作",
+    "旋律创作"
+  ],
+  "daysSummary": [
+    "從第一個午後到片尾字幕，寫下兩個人共享的日常。",
+    "从第一个午后到片尾字幕，写下两个人共享的日常。"
+  ],
+  "encounterGenre": [
+    "華語歌曲",
+    "华语歌曲"
+  ],
+  "encounterSummary": [
+    "五首歌，寫途中相遇、重新開始，以及幸福的形狀。",
+    "五首歌，写途中相遇、重新开始，以及幸福的形状。"
+  ],
+  "diaryTitle": [
+    "音樂日記",
+    "音乐日记"
+  ],
+  "diaryIntro": [
+    "從日常片刻寫成的幾首歌。",
+    "从日常片刻写成的几首歌。"
+  ],
+  "oneZero": [
+    "一與零",
+    "一与零"
+  ],
+  "strawberry": [
+    "十月底的草莓季",
+    "十月底的草莓季"
+  ],
+  "everyday": [
+    "想像有妳的日常",
+    "想像有妳的日常"
   ]
 };
 
 const languageSelect = document.querySelector("#language");
-const languageOptions = new Set(["en", "zh-Hant", "zh-Hans"]);
+const isStudio = document.documentElement.dataset.page === "studio";
+const languageOptions = new Set(Array.from(languageSelect.options, (option) => option.value));
+const pageTranslations = isStudio ? { ...translations, ...studioTranslations } : translations;
 const languageKey = "lms2-language";
 const localizedElements = [...document.querySelectorAll("[data-copy]")].map((element) => ({
   element,
@@ -160,6 +192,7 @@ function initialLanguage() {
   } catch {
     // Storage can be blocked by browser settings.
   }
+  if (isStudio) return "en";
   return browserLanguage(navigator.languages?.length ? navigator.languages : [navigator.language || "en"]);
 }
 
@@ -175,8 +208,20 @@ function renderLanguage(language) {
   languageSelect.value = language;
   languageSelect.setAttribute("aria-label", localized("Language", "選擇語言", "选择语言"));
   for (const { element, english } of localizedElements) {
-    element.innerHTML = localized(english, ...translations[element.dataset.copy]);
+    element.innerHTML = localized(english, ...pageTranslations[element.dataset.copy]);
+    if (element.hasAttribute("lang")) {
+      element.lang = language === "en" ? "zh-Hans" : language;
+    }
   }
+  document.querySelector("nav").setAttribute("aria-label", localized("Main navigation", "主要導覽", "主导航"));
+  document.querySelectorAll(".wordmark").forEach((element) => {
+    element.setAttribute("aria-label", localized("LMS2 home", "LMS2 首頁", "LMS2 首页"));
+  });
+  if (isStudio) {
+    document.querySelector('[property="og:title"]').content = document.title;
+    return;
+  }
+
   const title = localized("LMS2 | Music by Lex Yang", "LMS2 | Lex Yang 的音樂", "LMS2 | Lex Yang 的音乐");
   document.title = title;
   document.querySelector('[property="og:title"]').content = title;
@@ -187,10 +232,6 @@ function renderLanguage(language) {
   );
   document.querySelector('[name="description"]').content = description;
   document.querySelector('[property="og:description"]').content = description;
-  document.querySelector("nav").setAttribute("aria-label", localized("Main navigation", "主要導覽", "主导航"));
-  document.querySelectorAll(".wordmark").forEach((element) => {
-    element.setAttribute("aria-label", localized("LMS2 home", "LMS2 首頁", "LMS2 首页"));
-  });
   document.querySelectorAll(".art-button").forEach((button) => {
     const title = button.closest("article").querySelector("h3").textContent;
     button.setAttribute("aria-label", localized("Explore ", "探索 ", "探索 ") + title);
