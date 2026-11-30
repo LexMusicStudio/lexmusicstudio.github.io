@@ -1,6 +1,17 @@
 const translations = {
-  "studioNav": ["工作室", "工作室"],
-  "studioLink": ["認識 Lex 與 Mora", "认识 Lex 与 Mora"],
+  "neteaseAlbum": ["在網易雲音樂收聽專輯", "在网易云音乐收听专辑"],
+  "moreTracks": [
+    "網易雲音樂的更多歌曲",
+    "网易云音乐的更多歌曲"
+  ],
+  "studioNav": [
+    "工作室",
+    "工作室"
+  ],
+  "studioLink": [
+    "認識 Lex 與 Mora",
+    "认识 Lex 与 Mora"
+  ],
   "skip": [
     "跳至主要內容",
     "跳转到主要内容"
@@ -118,8 +129,8 @@ const translations = {
     "国际音乐平台"
   ],
   "internationalAvailability": [
-    "LMS2 的音樂尚未在國際平台上架。",
-    "LMS2 的音乐尚未在国际平台上架。"
+    "LMS2 的音樂將於近期在國際平台上架。",
+    "LMS2 的音乐将于近期在国际平台上线。"
   ],
   "daysGenre": [
     "旋律創作",
@@ -144,18 +155,6 @@ const translations = {
   "diaryIntro": [
     "從日常片刻寫成的幾首歌。",
     "从日常片刻写成的几首歌。"
-  ],
-  "oneZero": [
-    "一與零",
-    "一与零"
-  ],
-  "strawberry": [
-    "十月底的草莓季",
-    "十月底的草莓季"
-  ],
-  "everyday": [
-    "想像有妳的日常",
-    "想像有妳的日常"
   ]
 };
 

@@ -156,13 +156,12 @@ dialog::backdrop { background: #080a10c9; }
 .diary-tracks li:last-child { border-block-end: 1px solid var(--line); }
 .diary-tracks a {
   display: grid;
-  grid-template-columns: 4rem 1fr auto;
+  grid-template-columns: minmax(0, 1fr) auto;
   align-items: baseline;
   gap: .65rem;
   padding-block: .8rem;
   text-decoration: none;
 }
-.diary-tracks time { color: var(--muted); font-variant-numeric: tabular-nums; }
 .diary-tracks a:hover, .diary-tracks a span:last-child { color: var(--accent); }
 .track-list a { color: var(--accent); }
 .nav-row nav { gap: clamp(.65rem, 2vw, 1.8rem); flex-wrap: wrap; }
@@ -171,3 +170,13 @@ dialog::backdrop { background: #080a10c9; }
   .diary-inner { grid-template-columns: minmax(0, 1fr); }
   .diary-content { grid-row: 1; }
 }
+
+.more-tracks {
+  width: min(100%, 32rem);
+  margin: 1.5rem auto 0;
+  border-block: 1px solid var(--line);
+  text-align: start;
+}
+.more-tracks summary { cursor: pointer; padding-block: .75rem; }
+.more-tracks ul { list-style: none; padding: 0; margin: 0 0 .75rem; }
+.more-tracks a { display: block; padding-block: .4rem; color: var(--accent); }
