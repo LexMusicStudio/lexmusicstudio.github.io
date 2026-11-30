@@ -180,3 +180,6 @@ dialog::backdrop { background: #080a10c9; }
 .more-tracks summary { cursor: pointer; padding-block: .75rem; }
 .more-tracks ul { list-style: none; padding: 0; margin: 0 0 .75rem; }
 .more-tracks a { display: block; padding-block: .4rem; color: var(--accent); }
+
+#qishui-button { background: transparent; cursor: pointer; }
+#qishui-hint { margin: .75rem 0 0; color: var(--muted); }

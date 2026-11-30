@@ -100,3 +100,11 @@ dialog.addEventListener("click", (event) => {
 });
 
 dialog.addEventListener("close", () => trigger?.focus());
+
+const qishuiButton = document.querySelector("#qishui-button");
+const qishuiHint = document.querySelector("#qishui-hint");
+
+qishuiButton.addEventListener("click", () => {
+  qishuiHint.hidden = !qishuiHint.hidden;
+  qishuiButton.setAttribute("aria-expanded", String(!qishuiHint.hidden));
+});

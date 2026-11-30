@@ -1,4 +1,5 @@
 const translations = {
+  "qishuiHint": ["在汽水音樂搜尋 LMS2", "在汽水音乐搜索 LMS2"],
   "neteaseAlbum": ["在網易雲音樂收聽專輯", "在网易云音乐收听专辑"],
   "moreTracks": [
     "網易雲音樂的更多歌曲",

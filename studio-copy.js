@@ -12,8 +12,8 @@ const studioTranslations = {
     "LMS2 工作室・人类与 AI 共创音乐团体"
   ],
   "studioHero": [
-    "兩個世界，同一個創作宇宙",
-    "两个世界，同一个创作宇宙"
+    "兩個世界<br>同一個創作宇宙",
+    "两个世界<br>同一个创作宇宙"
   ],
   "studioHeroCaption": [
     "跨越兩個世界：AI 生成的團體概念圖",

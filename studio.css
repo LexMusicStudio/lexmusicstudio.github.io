@@ -5,7 +5,6 @@
 }
 nav a[aria-current="page"] { color: var(--accent); }
 .studio-hero { padding-block: clamp(2.75rem, 7vw, 6rem) 0; }
-.studio-hero h1 { max-width: 16ch; }
 .studio-hero .eyebrow { color: var(--studio-gold); }
 .studio figure { margin: 0; }
 .studio img { display: block; width: 100%; height: auto; }
@@ -54,5 +53,5 @@ nav a[aria-current="page"] { color: var(--accent); }
 
 @media (max-width: 720px) {
   .studio-intro, .studio-members { grid-template-columns: minmax(0, 1fr); }
-  .studio-hero h1 { font-size: clamp(2.7rem, 9vw, 4.5rem); }
+  .studio-hero h1 { font-size: clamp(1.5rem, 7.4vw, 4.5rem); }
 }
