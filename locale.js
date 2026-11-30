@@ -1,4 +1,7 @@
 const translations = {
+  "shareImageAlt": ["兩個身影站在金藍交織的天體下方", "两个身影站在金蓝交织的天体下方"],
+  "seoDescription": ["LMS2 由音樂製作人 Lex Yang 與 AI 創作夥伴 Mora 組成，探索電影感電子音樂、旋律創作與跨文化聲音。", "LMS2 由音乐制作人 Lex Yang 与 AI 创作伙伴 Mora 组成，探索电影感电子音乐、旋律创作与跨文化声音。"],
+  "homePageTitle": ["LMS2｜電影感音樂與人機共創音樂團體", "LMS2｜电影感音乐与人机共创音乐团体"],
   "qishuiHint": ["在汽水音樂搜尋 LMS2", "在汽水音乐搜索 LMS2"],
   "neteaseAlbum": ["在網易雲音樂收聽專輯", "在网易云音乐收听专辑"],
   "moreTracks": [
@@ -168,6 +171,14 @@ const localizedElements = [...document.querySelectorAll("[data-copy]")].map((ele
   element,
   english: element.innerHTML,
 }));
+const localizedAttributes = ["content", "alt"].flatMap((attribute) =>
+  Array.from(document.querySelectorAll(`[data-copy-${attribute}]`), (element) => ({
+    element,
+    attribute,
+    key: element.getAttribute(`data-copy-${attribute}`),
+    english: element.getAttribute(attribute),
+  }))
+);
 const listen = document.querySelector("#listen");
 const international = document.querySelector("#international-platforms");
 const china = document.querySelector("#china-platforms");
@@ -213,25 +224,17 @@ function renderLanguage(language) {
       element.lang = language === "en" ? "zh-Hans" : language;
     }
   }
+  for (const { element, attribute, key, english } of localizedAttributes) {
+    element.setAttribute(attribute, localized(english, ...pageTranslations[key]));
+  }
   document.querySelector("nav").setAttribute("aria-label", localized("Main navigation", "主要導覽", "主导航"));
   document.querySelectorAll(".wordmark").forEach((element) => {
     element.setAttribute("aria-label", localized("LMS2 home", "LMS2 首頁", "LMS2 首页"));
   });
-  if (isStudio) {
-    document.querySelector('[property="og:title"]').content = document.title;
-    return;
-  }
+  document.querySelector('[property="og:title"]').content = document.title;
+  document.querySelector('[name="twitter:title"]').content = document.title;
+  if (isStudio) return;
 
-  const title = localized("LMS2 | Music by Lex Yang", "LMS2 | Lex Yang 的音樂", "LMS2 | Lex Yang 的音乐");
-  document.title = title;
-  document.querySelector('[property="og:title"]').content = title;
-  const description = localized(
-    "LMS2 is the music project of Lex Yang. Explore cinematic electronic music, melodic songwriting, and Chinese instrumental textures.",
-    "探索 Lex Yang 的音樂企劃 LMS2，聆聽電影感電子音樂、旋律創作與中式器樂。",
-    "探索 Lex Yang 的音乐企划 LMS2，聆听电影感电子音乐、旋律创作与中式器乐。"
-  );
-  document.querySelector('[name="description"]').content = description;
-  document.querySelector('[property="og:description"]').content = description;
   document.querySelectorAll(".art-button").forEach((button) => {
     const title = button.closest("article").querySelector("h3").textContent;
     button.setAttribute("aria-label", localized("Explore ", "探索 ", "探索 ") + title);

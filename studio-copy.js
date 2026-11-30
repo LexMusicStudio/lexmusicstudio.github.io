@@ -1,12 +1,13 @@
 const studioTranslations = {
+  "moraPortraitAlt": ["LMS2 虛擬 AI 創作夥伴 Mora 的肖像", "LMS2 虚拟 AI 创作伙伴 Mora 的肖像"],
+  "lexPortraitAlt": ["LMS2 創辦人暨音樂製作人 Lex Yang 的 AI 輔助肖像", "LMS2 创始人兼音乐制作人 Lex Yang 的 AI 辅助肖像"],
+  "shareImageAlt": ["Lex 與 Mora 身處兩個相連創作世界的 AI 生成插畫", "Lex 与 Mora 身处两个相连创作世界的 AI 生成插画"],
+  "seoDescription": ["認識 LMS2 的人類音樂製作人 Lex Yang 與 AI 創作夥伴 Mora，探索電影敘事、音樂與共創方式。", "认识 LMS2 的人类音乐制作人 Lex Yang 与 AI 创作伙伴 Mora，探索电影叙事、音乐与共创方式。"],
   "studioSignature": [
     "<span lang=\"en\">Personal in Origin, Universal in Meaning.</span>",
     "<span lang=\"en\">Personal in Origin, Universal in Meaning.</span>"
   ],
-  "studioPageTitle": [
-    "LMS2 工作室｜人類與 AI 共創音樂團體",
-    "LMS2 工作室｜人类与 AI 共创音乐团体"
-  ],
+  "studioPageTitle": ["Lex 與 Mora｜LMS2 人機共創音樂團體", "Lex 与 Mora｜LMS2 人机共创音乐团体"],
   "studioLabel": [
     "LMS2 工作室・人類與 AI 共創音樂團體",
     "LMS2 工作室・人类与 AI 共创音乐团体"
