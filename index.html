@@ -253,8 +253,12 @@
     <div class="dialog-inner">
       <form method="dialog"><button class="dialog-close" autofocus aria-label="Close NetEase Cloud Music" data-copy-aria-label="neteaseClose">×</button></form>
       <h2 id="netease-title" data-copy="netease">NetEase Cloud Music</h2>
-      <iframe id="netease-frame" title="NetEase Cloud Music" sandbox="allow-scripts allow-same-origin allow-forms"></iframe>
       <a id="netease-external" target="_blank" rel="noopener noreferrer" data-copy="neteaseExternal">Open in NetEase Cloud Music</a>
+      <label id="netease-tracks-label" hidden>
+        <span data-copy="selectedTracks">Selected tracks</span>
+        <select id="netease-tracks"></select>
+      </label>
+      <iframe id="netease-frame" title="NetEase Cloud Music" allow="autoplay" sandbox="allow-scripts allow-same-origin allow-forms"></iframe>
     </div>
   </dialog>
   <!-- Cloudflare Web Analytics -->

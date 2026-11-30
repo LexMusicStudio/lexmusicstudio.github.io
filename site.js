@@ -120,7 +120,18 @@ qishuiButton.addEventListener("click", () => {
 const neteaseDialog = document.querySelector("#netease-dialog");
 const neteaseFrame = document.querySelector("#netease-frame");
 const neteaseExternal = document.querySelector("#netease-external");
+const neteaseTrackSelect = document.querySelector("#netease-tracks");
+const neteaseTrackLabel = document.querySelector("#netease-tracks-label");
 let neteaseTrigger;
+
+function loadNetEasePlayer(kind, id) {
+  neteaseFrame.dataset.kind = kind;
+  neteaseFrame.src = `https://music.163.com/outchain/player?type=${kind === "song" ? 2 : 1}&id=${id}&auto=0&height=${kind === "song" ? 66 : 430}`;
+}
+
+neteaseTrackSelect.addEventListener("change", () => {
+  loadNetEasePlayer("song", neteaseTrackSelect.value);
+});
 
 document.addEventListener("click", (event) => {
   if (event.defaultPrevented || event.button !== 0 || event.metaKey || event.ctrlKey
@@ -130,7 +141,7 @@ document.addEventListener("click", (event) => {
   if (!link || link.target === "_blank") return;
   const url = new URL(link.href);
   const match = url.origin === "https://music.163.com"
-    && url.hash.match(/^#\/(song|album|artist)\?id=(\d+)$/);
+    && url.hash.match(/^#\/(song|album)\?id=(\d+)$/);
   if (!match) return;
 
   event.preventDefault();
@@ -138,9 +149,15 @@ document.addEventListener("click", (event) => {
   neteaseTrigger = link;
   neteaseExternal.href = url.href;
   neteaseFrame.title = document.querySelector("#netease-title").textContent;
-  neteaseFrame.dataset.kind = kind;
-  neteaseFrame.src = kind === "artist" ? url.href
-    : `https://music.163.com/outchain/player?type=${kind === "song" ? 2 : 1}&id=${id}&auto=0&height=${kind === "song" ? 66 : 430}`;
+  // The mobile album widget can load without a track list. Use its single-track player instead.
+  const useTrackPicker = kind === "album" && id === "412454438" && matchMedia("(max-width: 580px)").matches;
+  neteaseTrackLabel.hidden = !useTrackPicker;
+  if (useTrackPicker) {
+    neteaseTrackSelect.replaceChildren(...releases.mobius.tracks.map((name) => new Option(name, neteaseTrackIds[name])));
+    loadNetEasePlayer("song", neteaseTrackSelect.value);
+  } else {
+    loadNetEasePlayer(kind, id);
+  }
   neteaseDialog.showModal();
 });
 
