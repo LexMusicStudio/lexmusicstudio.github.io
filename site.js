@@ -126,7 +126,11 @@ let neteaseTrigger;
 
 function loadNetEasePlayer(kind, id) {
   neteaseFrame.dataset.kind = kind;
-  neteaseFrame.src = `https://music.163.com/outchain/player?type=${kind === "song" ? 2 : 1}&id=${id}&auto=0&height=${kind === "song" ? 66 : 430}`;
+  // NetEase redirects its desktop embed to HTTP for mobile user agents.
+  const mobile = matchMedia("(max-width: 580px), (pointer: coarse)").matches
+    || /Android|iPhone|iPad|iPod|Mobile/i.test(navigator.userAgent);
+  const playerPath = mobile ? "/m/outchain/player" : "/outchain/player";
+  neteaseFrame.src = `https://music.163.com${playerPath}?type=${kind === "song" ? 2 : 1}&id=${id}&auto=0&height=${kind === "song" ? 66 : 430}`;
 }
 
 neteaseTrackSelect.addEventListener("change", () => {
