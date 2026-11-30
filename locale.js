@@ -1,4 +1,6 @@
 const translations = {
+  "neteaseClose": ["關閉網易雲音樂", "关闭网易云音乐"],
+  "neteaseExternal": ["在網易雲音樂開啟", "在网易云音乐打开"],
   "shareImageAlt": ["兩個身影站在金藍交織的天體下方", "两个身影站在金蓝交织的天体下方"],
   "seoDescription": ["LMS2 由音樂製作人 Lex Yang 與 AI 創作夥伴 Mora 組成，探索電影感電子音樂、旋律創作與跨文化聲音。", "LMS2 由音乐制作人 Lex Yang 与 AI 创作伙伴 Mora 组成，探索电影感电子音乐、旋律创作与跨文化声音。"],
   "homePageTitle": ["LMS2｜電影感音樂與人機共創音樂團體", "LMS2｜电影感音乐与人机共创音乐团体"],
@@ -171,7 +173,7 @@ const localizedElements = [...document.querySelectorAll("[data-copy]")].map((ele
   element,
   english: element.innerHTML,
 }));
-const localizedAttributes = ["content", "alt"].flatMap((attribute) =>
+const localizedAttributes = ["content", "alt", "aria-label"].flatMap((attribute) =>
   Array.from(document.querySelectorAll(`[data-copy-${attribute}]`), (element) => ({
     element,
     attribute,
@@ -239,7 +241,7 @@ function renderLanguage(language) {
     const title = button.closest("article").querySelector("h3").textContent;
     button.setAttribute("aria-label", localized("Explore ", "探索 ", "探索 ") + title);
   });
-  document.querySelector(".dialog-close").setAttribute("aria-label", localized("Close project details", "關閉作品詳情", "关闭作品详情"));
+  document.querySelector("#release-dialog .dialog-close").setAttribute("aria-label", localized("Close project details", "關閉作品詳情", "关闭作品详情"));
   const signature = document.querySelector(".signature");
   signature.lang = language === "zh-Hans" ? "zh-Hans" : "zh-Hant";
   signature.textContent = localized("始於心念，迴響人間。", "始於心念，迴響人間。", "始于心念，回响人间。");

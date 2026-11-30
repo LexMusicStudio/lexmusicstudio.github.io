@@ -116,3 +116,39 @@ qishuiButton.addEventListener("click", () => {
   qishuiHint.hidden = !qishuiHint.hidden;
   qishuiButton.setAttribute("aria-expanded", String(!qishuiHint.hidden));
 });
+
+const neteaseDialog = document.querySelector("#netease-dialog");
+const neteaseFrame = document.querySelector("#netease-frame");
+const neteaseExternal = document.querySelector("#netease-external");
+let neteaseTrigger;
+
+document.addEventListener("click", (event) => {
+  if (event.defaultPrevented || event.button !== 0 || event.metaKey || event.ctrlKey
+    || event.shiftKey || event.altKey) return;
+
+  const link = event.target.closest("a[href]");
+  if (!link || link.target === "_blank") return;
+  const url = new URL(link.href);
+  const match = url.origin === "https://music.163.com"
+    && url.hash.match(/^#\/(song|album|artist)\?id=(\d+)$/);
+  if (!match) return;
+
+  event.preventDefault();
+  const [, kind, id] = match;
+  neteaseTrigger = link;
+  neteaseExternal.href = url.href;
+  neteaseFrame.title = document.querySelector("#netease-title").textContent;
+  neteaseFrame.dataset.kind = kind;
+  neteaseFrame.src = kind === "artist" ? url.href
+    : `https://music.163.com/outchain/player?type=${kind === "song" ? 2 : 1}&id=${id}&auto=0&height=${kind === "song" ? 66 : 430}`;
+  neteaseDialog.showModal();
+});
+
+neteaseDialog.addEventListener("click", (event) => {
+  if (event.target === neteaseDialog) neteaseDialog.close();
+});
+
+neteaseDialog.addEventListener("close", () => {
+  neteaseFrame.removeAttribute("src");
+  neteaseTrigger?.focus();
+});

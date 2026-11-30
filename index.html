@@ -214,8 +214,8 @@
         <h3 data-copy="chinaPlatforms">China music platforms</h3>
         <p data-copy="chinaAvailability">Some tracks are exclusive to NetEase Cloud Music. Qishui Music and QQ Music carry only Chinese-language songs.</p>
         <div class="platforms">
-          <a class="button secondary" href="https://music.163.com/#/artist?id=130367034" data-copy="netease">NetEase Cloud Music</a>
-          <a class="button secondary" href="https://y.qq.com/n/ryqq_v2/singer/0006O5sw3a38ID" data-copy="qq">QQ Music</a>
+          <a class="button secondary" href="https://music.163.com/#/artist?id=130367034" target="_blank" rel="noopener noreferrer" data-copy="netease">NetEase Cloud Music</a>
+          <a class="button secondary" href="https://y.qq.com/n/ryqq_v2/singer/0006O5sw3a38ID" target="_blank" rel="noopener noreferrer" data-copy="qq">QQ Music</a>
           <button class="button secondary" type="button" id="qishui-button" aria-expanded="false" aria-controls="qishui-hint" data-copy="qishui">Qishui Music</button>
         </div>
         <p id="qishui-hint" hidden data-copy="qishuiHint">Search for LMS2 in Qishui Music.</p>
@@ -247,6 +247,14 @@
       <p id="dialog-description"></p>
       <h3 data-copy="selectedTracks">Selected tracks</h3>
       <ul id="dialog-tracks" class="track-list"></ul>
+    </div>
+  </dialog>
+  <dialog id="netease-dialog" aria-labelledby="netease-title">
+    <div class="dialog-inner">
+      <form method="dialog"><button class="dialog-close" autofocus aria-label="Close NetEase Cloud Music" data-copy-aria-label="neteaseClose">×</button></form>
+      <h2 id="netease-title" data-copy="netease">NetEase Cloud Music</h2>
+      <iframe id="netease-frame" title="NetEase Cloud Music" sandbox="allow-scripts allow-same-origin allow-forms"></iframe>
+      <a id="netease-external" target="_blank" rel="noopener noreferrer" data-copy="neteaseExternal">Open in NetEase Cloud Music</a>
     </div>
   </dialog>
 </body>
