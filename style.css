@@ -86,7 +86,6 @@ dialog::backdrop { background: #080a10c9; }
 .dialog-close { position: absolute; top: .8rem; right: .8rem; border: 1px solid var(--line); background: transparent; width: 44px; height: 44px; border-radius: 50%; font-size: 1.5rem; line-height: 1; cursor: pointer; }
 .track-list { list-style: none; margin: 0; padding: 0; }
 .track-list li { border-top: 1px solid var(--line); display: flex; justify-content: space-between; align-items: center; gap: .75rem; padding: .6rem 0; }
-.track-list a { color: var(--accent); font-size: .875rem; white-space: nowrap; text-underline-offset: .2em; }
 
 @media (max-width: 800px) {
   .wrap { width: calc(100% - 56px); }
@@ -116,4 +115,21 @@ dialog::backdrop { background: #080a10c9; }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
   .art-button img { transition: none; }
+}
+
+#language {
+  color: var(--text);
+  background: #171b21;
+  border: 1px solid #ffffff40;
+  border-radius: 4px;
+  padding: .45rem .55rem;
+  font: inherit;
+  font-size: .9rem;
+}
+.platform-group { margin-top: 2rem; }
+.platform-group .platforms { margin-top: .8rem; }
+
+@media (max-width: 520px) {
+  .nav-row { flex-wrap: wrap; padding-block: .7rem; gap: .6rem 1rem; }
+  .nav-row nav { order: 1; flex-basis: 100%; }
 }

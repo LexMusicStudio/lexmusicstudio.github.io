@@ -8,23 +8,29 @@
   <meta property="og:type" content="website">
   <meta property="og:title" content="LMS2 | Music by Lex Yang">
   <meta property="og:description" content="Personal in Origin, Universal in Meaning. Explore the music and stories of LMS2.">
-  <meta property="og:url" content="https://lms2-music.pluckypesto16.chatgpt.site/">
-  <meta property="og:image" content="https://lms2-music.pluckypesto16.chatgpt.site/assets/hero.webp">
+  <meta property="og:url" content="https://lexmusicstudio.github.io/">
+  <meta property="og:image" content="https://lexmusicstudio.github.io/assets/hero.webp">
   <title>LMS2 | Music by Lex Yang</title>
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="style.css">
+  <script src="locale.js" defer></script>
   <script src="site.js" defer></script>
 </head>
 <body>
-  <a class="skip" href="#main">Skip to content</a>
+  <a class="skip" href="#main" data-copy="skip">Skip to content</a>
   <header class="masthead">
     <div class="wrap nav-row">
       <a class="wordmark" href="./" aria-label="LMS2 home">LMS<span>2</span></a>
       <nav aria-label="Main navigation">
-        <a href="#music">Music</a>
-        <a href="#about">About</a>
-        <a class="nav-listen" href="#listen">Listen</a>
+        <a href="#music" data-copy="music">Music</a>
+        <a href="#about" data-copy="about">About</a>
+        <a class="nav-listen" href="#listen" data-copy="listen">Listen</a>
       </nav>
+      <select id="language" aria-label="Language">
+        <option value="en" lang="en">English</option>
+        <option value="zh-Hant" lang="zh-Hant">繁體中文</option>
+        <option value="zh-Hans" lang="zh-Hans">简体中文</option>
+      </select>
     </div>
   </header>
   <main id="main">
@@ -32,17 +38,17 @@
       <img class="hero-art" src="assets/hero.webp" alt="" fetchpriority="high">
       <div class="hero-shade"></div>
       <div class="wrap hero-inner">
-        <p class="eyebrow"><span></span> THE MUSIC OF LEX YANG</p>
-        <h1 id="hero-title">Personal in Origin,<br><em>Universal in Meaning.</em></h1>
-        <p class="hero-copy">Cinematic electronic music, melodic songwriting, and stories drawn from lived experience.</p>
-        <a class="button primary" href="#music">Explore the music</a>
+        <p class="eyebrow" data-copy="heroEyebrow"><span></span> THE MUSIC OF LEX YANG</p>
+        <h1 id="hero-title" data-copy="heroTitle">Personal in Origin,<br><em>Universal in Meaning.</em></h1>
+        <p class="hero-copy" data-copy="heroDescription">Cinematic electronic music, melodic songwriting, and stories drawn from lived experience.</p>
+        <a class="button primary" href="#music" data-copy="exploreMusic">Explore the music</a>
       </div>
     </section>
 
     <section id="music" class="wrap music-section" aria-labelledby="music-title">
       <div class="section-heading">
-        <div><p class="eyebrow">DISCOGRAPHY</p><h2 id="music-title">Selected music</h2></div>
-        <p>Three projects, from the quiet pull between people to the strange loops of a dream.</p>
+        <div><p class="eyebrow" data-copy="discography">DISCOGRAPHY</p><h2 id="music-title" data-copy="selectedMusic">Selected music</h2></div>
+        <p data-copy="musicIntro">Three projects, from the quiet pull between people to the strange loops of a dream.</p>
       </div>
       <div class="release-grid">
         <article class="release" id="mobius">
@@ -51,49 +57,56 @@
           </button>
           <p class="release-type">DEEP HOUSE · MINIMAL HOUSE · TECHNO</p>
           <h3>The Möbius Dream</h3>
-          <p>Dreams, mirrored selves, and the feeling of returning to a place you’ve never left.</p>
-          <button class="text-button" type="button" data-release="mobius">Explore project</button>
+          <p data-copy="mobiusSummary">Dreams, mirrored selves, and the feeling of returning to a place you’ve never left.</p>
+          <button class="text-button" type="button" data-release="mobius" data-copy="exploreProject">Explore project</button>
         </article>
         <article class="release" id="universe">
           <button class="art-button" type="button" data-release="universe" aria-label="Explore A Universe Within">
             <img src="assets/universe.webp" alt="" width="620" height="620" loading="lazy">
           </button>
-          <p class="release-type">CINEMATIC ELECTRONIC · MELODIC</p>
+          <p class="release-type" data-copy="universeGenre">CINEMATIC ELECTRONIC · MELODIC</p>
           <h3>A Universe Within</h3>
-          <p>Stories about finding your own footing and learning how to grow alongside someone else.</p>
-          <button class="text-button" type="button" data-release="universe">Explore project</button>
+          <p data-copy="universeSummary">Stories about finding your own footing and learning how to grow alongside someone else.</p>
+          <button class="text-button" type="button" data-release="universe" data-copy="exploreProject">Explore project</button>
         </article>
         <article class="release" id="between">
           <button class="art-button" type="button" data-release="between" aria-label="Explore Between Worlds">
             <img src="assets/between.webp" alt="" width="620" height="620" loading="lazy">
           </button>
-          <p class="release-type">CHINESE INSTRUMENTS · ELECTRONIC</p>
+          <p class="release-type" data-copy="betweenGenre">CHINESE INSTRUMENTS · ELECTRONIC</p>
           <h3>Between Worlds</h3>
-          <p>Chinese bamboo flute and violin move through electronic textures and progressive-rock guitar.</p>
-          <button class="text-button" type="button" data-release="between">Explore project</button>
+          <p data-copy="betweenSummary">Chinese bamboo flute and violin move through electronic textures and progressive-rock guitar.</p>
+          <button class="text-button" type="button" data-release="between" data-copy="exploreProject">Explore project</button>
         </article>
       </div>
     </section>
 
     <section id="about" class="about" aria-labelledby="about-title">
       <div class="wrap about-inner">
-        <div><p class="eyebrow">ABOUT LMS2</p><h2 id="about-title">Music told<br>in scenes.</h2></div>
+        <div><p class="eyebrow" data-copy="aboutEyebrow">ABOUT LMS2</p><h2 id="about-title" data-copy="aboutTitle">Music told<br>in scenes.</h2></div>
         <div class="about-copy">
-          <p>LMS2 is the music project of Lex Yang, a Taiwanese producer who works with AI as part of his creative process. He approaches a track the way a filmmaker approaches a scene, working with point of view, pacing, and the moment that lingers after the story ends.</p>
-          <p>A breakfast for two can become a song. A question about who is dreaming can become an electronic track. The details come from his world. What they bring to mind belongs to the listener.</p>
+          <p data-copy="biography">LMS2 is the music project of Lex Yang, a Taiwanese producer who works with AI as part of his creative process. He approaches a track the way a filmmaker approaches a scene, working with point of view, pacing, and the moment that lingers after the story ends.</p>
+          <p data-copy="inspiration">A breakfast for two can become a song. A question about who is dreaming can become an electronic track. The details come from his world. What they bring to mind belongs to the listener.</p>
           <p class="signature" lang="zh-Hant">始於心念，迴響人間。</p>
         </div>
       </div>
     </section>
 
     <section id="listen" class="wrap listen" aria-labelledby="listen-title">
-      <p class="eyebrow">FIND LMS2</p>
-      <h2 id="listen-title">Take the music with you.</h2>
-      <p>Search for LMS2 and its tracks on your preferred platform.</p>
-      <div class="platforms">
-        <a class="button secondary" href="https://www.youtube.com/results?search_query=LMS2+music+Lex+Yang" target="_blank" rel="noopener noreferrer">Search YouTube</a>
-        <a class="button secondary" href="https://open.spotify.com/search/LMS2" target="_blank" rel="noopener noreferrer">Search Spotify</a>
-        <a class="button secondary" href="https://music.apple.com/us/search?term=LMS2" target="_blank" rel="noopener noreferrer">Search Apple Music</a>
+      <p class="eyebrow" data-copy="findMusic">FIND LMS2</p>
+      <h2 id="listen-title" data-copy="listenTitle">Take the music with you.</h2>
+      <div id="international-platforms" class="platform-group">
+        <h3 data-copy="internationalPlatforms">International platforms</h3>
+        <p data-copy="internationalAvailability">LMS2 music has not been released on international platforms yet.</p>
+      </div>
+      <div id="china-platforms" class="platform-group">
+        <h3 data-copy="chinaPlatforms">China music platforms</h3>
+        <p data-copy="chinaAvailability">Some tracks are exclusive to NetEase Cloud Music. Qishui Music and QQ Music carry only Chinese-language songs.</p>
+        <div class="platforms">
+          <a class="button secondary" href="https://music.163.com/" data-copy="netease">NetEase Cloud Music</a>
+          <a class="button secondary" href="https://www.qishui.com/" data-copy="qishui">Qishui Music</a>
+          <a class="button secondary" href="https://y.qq.com/" data-copy="qq">QQ Music</a>
+        </div>
       </div>
     </section>
   </main>
@@ -101,7 +114,7 @@
   <footer><div class="wrap footer-row">
     <a class="wordmark" href="./" aria-label="LMS2 home">LMS<span>2</span></a>
     <p>© 2026 LMS2 · Lex Yang</p>
-    <a class="back-top" href="#main">Back to top</a>
+    <a class="back-top" href="#main" data-copy="backToTop">Back to top</a>
   </div></footer>
 
   <dialog id="release-dialog" aria-labelledby="dialog-title">
@@ -110,7 +123,7 @@
       <p class="eyebrow" id="dialog-genre"></p>
       <h2 id="dialog-title"></h2>
       <p id="dialog-description"></p>
-      <h3>Selected tracks</h3>
+      <h3 data-copy="selectedTracks">Selected tracks</h3>
       <ul id="dialog-tracks" class="track-list"></ul>
     </div>
   </dialog>
