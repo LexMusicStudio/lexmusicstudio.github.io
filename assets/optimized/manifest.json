@@ -1,0 +1,569 @@
+{
+  "schemaVersion": 1,
+  "encoder": {
+    "sharp": "0.34.5",
+    "vips": "8.17.3",
+    "webp": "1.6.0"
+  },
+  "images": [
+    {
+      "id": "hero",
+      "source": "assets/hero.webp",
+      "sourceHash": "8ded2a577c431937835f121dc3653b66dec72404e3ea277a6b0dd8fc36ee9b2c",
+      "sourceBytes": 326088,
+      "width": 1254,
+      "height": 727,
+      "outputDir": "hero",
+      "role": "homeHero",
+      "quality": 82,
+      "widths": [
+        480,
+        768,
+        960,
+        1280,
+        1920
+      ],
+      "sizes": "(max-width: 580px) max(100vw, 774px), (max-width: 800px) max(80vw, 820px), max(69vw, 932px)",
+      "src": "assets/optimized/hero/hero-768.webp",
+      "srcset": "assets/optimized/hero/hero-480.webp 480w, assets/optimized/hero/hero-768.webp 768w, assets/optimized/hero/hero-960.webp 960w, assets/optimized/hero/hero-1254.webp 1254w",
+      "variants": [
+        {
+          "path": "assets/optimized/hero/hero-480.webp",
+          "width": 480,
+          "height": 278,
+          "bytes": 35604
+        },
+        {
+          "path": "assets/optimized/hero/hero-768.webp",
+          "width": 768,
+          "height": 445,
+          "bytes": 80312
+        },
+        {
+          "path": "assets/optimized/hero/hero-960.webp",
+          "width": 960,
+          "height": 557,
+          "bytes": 112430
+        },
+        {
+          "path": "assets/optimized/hero/hero-1254.webp",
+          "width": 1254,
+          "height": 727,
+          "bytes": 189548
+        }
+      ]
+    },
+    {
+      "id": "mobius",
+      "source": "assets/mobius.jpg",
+      "sourceHash": "8d9f4c3207a50b4f5c20754bed4249a09c3dfb0654929c004cc76d08bef7db46",
+      "sourceBytes": 302919,
+      "width": 900,
+      "height": 900,
+      "outputDir": "albums",
+      "role": "album",
+      "quality": 82,
+      "widths": [
+        320,
+        480,
+        640,
+        768,
+        900
+      ],
+      "sizes": "(max-width: 580px) calc(100vw - 38px), (max-width: 800px) calc((100vw - 56px - clamp(35.2px, 4.8vw, 64px)) / 3 - 2px), (min-width: 1344px) 390px, calc((100vw - 104px - clamp(35.2px, 4.8vw, 64px)) / 3 - 2px)",
+      "src": "assets/optimized/albums/mobius-768.webp",
+      "srcset": "assets/optimized/albums/mobius-320.webp 320w, assets/optimized/albums/mobius-480.webp 480w, assets/optimized/albums/mobius-640.webp 640w, assets/optimized/albums/mobius-768.webp 768w, assets/optimized/albums/mobius-900.webp 900w",
+      "variants": [
+        {
+          "path": "assets/optimized/albums/mobius-320.webp",
+          "width": 320,
+          "height": 320,
+          "bytes": 17822
+        },
+        {
+          "path": "assets/optimized/albums/mobius-480.webp",
+          "width": 480,
+          "height": 480,
+          "bytes": 37508
+        },
+        {
+          "path": "assets/optimized/albums/mobius-640.webp",
+          "width": 640,
+          "height": 640,
+          "bytes": 63792
+        },
+        {
+          "path": "assets/optimized/albums/mobius-768.webp",
+          "width": 768,
+          "height": 768,
+          "bytes": 87808
+        },
+        {
+          "path": "assets/optimized/albums/mobius-900.webp",
+          "width": 900,
+          "height": 900,
+          "bytes": 119680
+        }
+      ]
+    },
+    {
+      "id": "universe",
+      "source": "assets/universe.webp",
+      "sourceHash": "e7a8bc3dcfe195053b4a840eb64309076b4f733860d591badfaf9bbca840251e",
+      "sourceBytes": 203272,
+      "width": 780,
+      "height": 780,
+      "outputDir": "albums",
+      "role": "album",
+      "quality": 82,
+      "widths": [
+        320,
+        480,
+        640,
+        768,
+        900
+      ],
+      "sizes": "(max-width: 580px) calc(100vw - 38px), (max-width: 800px) calc((100vw - 56px - clamp(35.2px, 4.8vw, 64px)) / 3 - 2px), (min-width: 1344px) 390px, calc((100vw - 104px - clamp(35.2px, 4.8vw, 64px)) / 3 - 2px)",
+      "src": "assets/optimized/albums/universe-768.webp",
+      "srcset": "assets/optimized/albums/universe-320.webp 320w, assets/optimized/albums/universe-480.webp 480w, assets/optimized/albums/universe-640.webp 640w, assets/optimized/albums/universe-768.webp 768w, assets/optimized/albums/universe-780.webp 780w",
+      "variants": [
+        {
+          "path": "assets/optimized/albums/universe-320.webp",
+          "width": 320,
+          "height": 320,
+          "bytes": 28494
+        },
+        {
+          "path": "assets/optimized/albums/universe-480.webp",
+          "width": 480,
+          "height": 480,
+          "bytes": 57220
+        },
+        {
+          "path": "assets/optimized/albums/universe-640.webp",
+          "width": 640,
+          "height": 640,
+          "bytes": 91430
+        },
+        {
+          "path": "assets/optimized/albums/universe-768.webp",
+          "width": 768,
+          "height": 768,
+          "bytes": 120486
+        },
+        {
+          "path": "assets/optimized/albums/universe-780.webp",
+          "width": 780,
+          "height": 780,
+          "bytes": 162372
+        }
+      ]
+    },
+    {
+      "id": "between",
+      "source": "assets/between.webp",
+      "sourceHash": "b2cefeafd4b58a110ebb436c96fc59430117e707bd437f6327c956114690b777",
+      "sourceBytes": 64896,
+      "width": 780,
+      "height": 780,
+      "outputDir": "albums",
+      "role": "album",
+      "quality": 82,
+      "widths": [
+        320,
+        480,
+        640,
+        768,
+        900
+      ],
+      "sizes": "(max-width: 580px) calc(100vw - 38px), (max-width: 800px) calc((100vw - 56px - clamp(35.2px, 4.8vw, 64px)) / 3 - 2px), (min-width: 1344px) 390px, calc((100vw - 104px - clamp(35.2px, 4.8vw, 64px)) / 3 - 2px)",
+      "src": "assets/optimized/albums/between-768.webp",
+      "srcset": "assets/optimized/albums/between-320.webp 320w, assets/optimized/albums/between-480.webp 480w, assets/optimized/albums/between-640.webp 640w, assets/optimized/albums/between-768.webp 768w, assets/optimized/albums/between-780.webp 780w",
+      "variants": [
+        {
+          "path": "assets/optimized/albums/between-320.webp",
+          "width": 320,
+          "height": 320,
+          "bytes": 7360
+        },
+        {
+          "path": "assets/optimized/albums/between-480.webp",
+          "width": 480,
+          "height": 480,
+          "bytes": 14104
+        },
+        {
+          "path": "assets/optimized/albums/between-640.webp",
+          "width": 640,
+          "height": 640,
+          "bytes": 22946
+        },
+        {
+          "path": "assets/optimized/albums/between-768.webp",
+          "width": 768,
+          "height": 768,
+          "bytes": 31522
+        },
+        {
+          "path": "assets/optimized/albums/between-780.webp",
+          "width": 780,
+          "height": 780,
+          "bytes": 49568
+        }
+      ]
+    },
+    {
+      "id": "days-between",
+      "source": "assets/days-between.jpg",
+      "sourceHash": "36531ce261d7c9ebe50dd66b8fa4e2395f839f5f0d2558aa9c0bd3072f506d44",
+      "sourceBytes": 295964,
+      "width": 900,
+      "height": 900,
+      "outputDir": "albums",
+      "role": "album",
+      "quality": 82,
+      "widths": [
+        320,
+        480,
+        640,
+        768,
+        900
+      ],
+      "sizes": "(max-width: 580px) calc(100vw - 38px), (max-width: 800px) calc((100vw - 56px - clamp(35.2px, 4.8vw, 64px)) / 3 - 2px), (min-width: 1344px) 390px, calc((100vw - 104px - clamp(35.2px, 4.8vw, 64px)) / 3 - 2px)",
+      "src": "assets/optimized/albums/days-between-768.webp",
+      "srcset": "assets/optimized/albums/days-between-320.webp 320w, assets/optimized/albums/days-between-480.webp 480w, assets/optimized/albums/days-between-640.webp 640w, assets/optimized/albums/days-between-768.webp 768w, assets/optimized/albums/days-between-900.webp 900w",
+      "variants": [
+        {
+          "path": "assets/optimized/albums/days-between-320.webp",
+          "width": 320,
+          "height": 320,
+          "bytes": 15206
+        },
+        {
+          "path": "assets/optimized/albums/days-between-480.webp",
+          "width": 480,
+          "height": 480,
+          "bytes": 30968
+        },
+        {
+          "path": "assets/optimized/albums/days-between-640.webp",
+          "width": 640,
+          "height": 640,
+          "bytes": 51698
+        },
+        {
+          "path": "assets/optimized/albums/days-between-768.webp",
+          "width": 768,
+          "height": 768,
+          "bytes": 69472
+        },
+        {
+          "path": "assets/optimized/albums/days-between-900.webp",
+          "width": 900,
+          "height": 900,
+          "bytes": 94282
+        }
+      ]
+    },
+    {
+      "id": "encounter",
+      "source": "assets/encounter.jpg",
+      "sourceHash": "8eb30b4d3ceffd25aabb3380ff9a6420d0ab1b6d7934daaa7cee31208763a644",
+      "sourceBytes": 255509,
+      "width": 900,
+      "height": 900,
+      "outputDir": "albums",
+      "role": "album",
+      "quality": 82,
+      "widths": [
+        320,
+        480,
+        640,
+        768,
+        900
+      ],
+      "sizes": "(max-width: 580px) calc(100vw - 38px), (max-width: 800px) calc((100vw - 56px - clamp(35.2px, 4.8vw, 64px)) / 3 - 2px), (min-width: 1344px) 390px, calc((100vw - 104px - clamp(35.2px, 4.8vw, 64px)) / 3 - 2px)",
+      "src": "assets/optimized/albums/encounter-768.webp",
+      "srcset": "assets/optimized/albums/encounter-320.webp 320w, assets/optimized/albums/encounter-480.webp 480w, assets/optimized/albums/encounter-640.webp 640w, assets/optimized/albums/encounter-768.webp 768w, assets/optimized/albums/encounter-900.webp 900w",
+      "variants": [
+        {
+          "path": "assets/optimized/albums/encounter-320.webp",
+          "width": 320,
+          "height": 320,
+          "bytes": 17850
+        },
+        {
+          "path": "assets/optimized/albums/encounter-480.webp",
+          "width": 480,
+          "height": 480,
+          "bytes": 32912
+        },
+        {
+          "path": "assets/optimized/albums/encounter-640.webp",
+          "width": 640,
+          "height": 640,
+          "bytes": 50712
+        },
+        {
+          "path": "assets/optimized/albums/encounter-768.webp",
+          "width": 768,
+          "height": 768,
+          "bytes": 65556
+        },
+        {
+          "path": "assets/optimized/albums/encounter-900.webp",
+          "width": 900,
+          "height": 900,
+          "bytes": 81972
+        }
+      ]
+    },
+    {
+      "id": "music-diary",
+      "source": "assets/music-diary.jpg",
+      "sourceHash": "bd05d48c54be293bde4f1f824ed252006d660e5f18b8f1e5d1f66dc36256a4ab",
+      "sourceBytes": 447527,
+      "width": 1050,
+      "height": 1050,
+      "outputDir": "diary",
+      "role": "diary",
+      "quality": 82,
+      "widths": [
+        320,
+        480,
+        720,
+        900,
+        1050
+      ],
+      "sizes": "(max-width: 580px) calc(100vw - 36px), (max-width: 720px) calc(100vw - 56px), (max-width: 800px) calc((100vw - 56px - clamp(32px, 7vw, 96px)) / 2), (min-width: 1344px) 572px, calc((100vw - 104px - clamp(32px, 7vw, 96px)) / 2)",
+      "src": "assets/optimized/diary/music-diary-900.webp",
+      "srcset": "assets/optimized/diary/music-diary-320.webp 320w, assets/optimized/diary/music-diary-480.webp 480w, assets/optimized/diary/music-diary-720.webp 720w, assets/optimized/diary/music-diary-900.webp 900w, assets/optimized/diary/music-diary-1050.webp 1050w",
+      "variants": [
+        {
+          "path": "assets/optimized/diary/music-diary-320.webp",
+          "width": 320,
+          "height": 320,
+          "bytes": 26264
+        },
+        {
+          "path": "assets/optimized/diary/music-diary-480.webp",
+          "width": 480,
+          "height": 480,
+          "bytes": 53246
+        },
+        {
+          "path": "assets/optimized/diary/music-diary-720.webp",
+          "width": 720,
+          "height": 720,
+          "bytes": 100484
+        },
+        {
+          "path": "assets/optimized/diary/music-diary-900.webp",
+          "width": 900,
+          "height": 900,
+          "bytes": 139450
+        },
+        {
+          "path": "assets/optimized/diary/music-diary-1050.webp",
+          "width": 1050,
+          "height": 1050,
+          "bytes": 175162
+        }
+      ]
+    },
+    {
+      "id": "across-two-worlds",
+      "source": "assets/studio/across-two-worlds.jpg",
+      "sourceHash": "7728f188d7ca9d4d62a29ec7ab147fd5bb47cf773065accdc3e6b50556d1ecfd",
+      "sourceBytes": 589353,
+      "width": 1670,
+      "height": 941,
+      "outputDir": "studio",
+      "role": "studioHero",
+      "quality": 82,
+      "widths": [
+        480,
+        768,
+        960,
+        1080,
+        1280,
+        1670
+      ],
+      "sizes": "(max-width: 580px) calc(100vw - 36px), (max-width: 800px) calc(100vw - 56px), min(calc(100vw - 104px), 1240px)",
+      "src": "assets/optimized/studio/across-two-worlds-768.webp",
+      "srcset": "assets/optimized/studio/across-two-worlds-480.webp 480w, assets/optimized/studio/across-two-worlds-768.webp 768w, assets/optimized/studio/across-two-worlds-960.webp 960w, assets/optimized/studio/across-two-worlds-1080.webp 1080w, assets/optimized/studio/across-two-worlds-1280.webp 1280w, assets/optimized/studio/across-two-worlds-1670.webp 1670w",
+      "variants": [
+        {
+          "path": "assets/optimized/studio/across-two-worlds-480.webp",
+          "width": 480,
+          "height": 270,
+          "bytes": 33376
+        },
+        {
+          "path": "assets/optimized/studio/across-two-worlds-768.webp",
+          "width": 768,
+          "height": 433,
+          "bytes": 70288
+        },
+        {
+          "path": "assets/optimized/studio/across-two-worlds-960.webp",
+          "width": 960,
+          "height": 541,
+          "bytes": 97014
+        },
+        {
+          "path": "assets/optimized/studio/across-two-worlds-1080.webp",
+          "width": 1080,
+          "height": 609,
+          "bytes": 117066
+        },
+        {
+          "path": "assets/optimized/studio/across-two-worlds-1280.webp",
+          "width": 1280,
+          "height": 721,
+          "bytes": 145380
+        },
+        {
+          "path": "assets/optimized/studio/across-two-worlds-1670.webp",
+          "width": 1670,
+          "height": 941,
+          "bytes": 207990
+        }
+      ]
+    },
+    {
+      "id": "lex-artist-portrait",
+      "source": "assets/studio/lex-artist-portrait.jpg",
+      "sourceHash": "c4ee68daa0ec4ced324a24df0c446211f1fc8c76e029d1230ba24bccf2154b50",
+      "sourceBytes": 377452,
+      "width": 1254,
+      "height": 1254,
+      "outputDir": "studio",
+      "role": "portrait",
+      "quality": 85,
+      "widths": [
+        320,
+        480,
+        640,
+        768,
+        960,
+        1080,
+        1254
+      ],
+      "sizes": "(max-width: 580px) calc(100vw - 38px), (max-width: 720px) calc(100vw - 58px), (max-width: 800px) calc((100vw - 56px - clamp(16px, 3vw, 36px)) / 2 - 2px), (min-width: 1344px) 600px, calc((100vw - 104px - clamp(16px, 3vw, 36px)) / 2 - 2px)",
+      "src": "assets/optimized/studio/lex-artist-portrait-768.webp",
+      "srcset": "assets/optimized/studio/lex-artist-portrait-320.webp 320w, assets/optimized/studio/lex-artist-portrait-480.webp 480w, assets/optimized/studio/lex-artist-portrait-640.webp 640w, assets/optimized/studio/lex-artist-portrait-768.webp 768w, assets/optimized/studio/lex-artist-portrait-960.webp 960w, assets/optimized/studio/lex-artist-portrait-1080.webp 1080w, assets/optimized/studio/lex-artist-portrait-1254.webp 1254w",
+      "variants": [
+        {
+          "path": "assets/optimized/studio/lex-artist-portrait-320.webp",
+          "width": 320,
+          "height": 320,
+          "bytes": 16082
+        },
+        {
+          "path": "assets/optimized/studio/lex-artist-portrait-480.webp",
+          "width": 480,
+          "height": 480,
+          "bytes": 28202
+        },
+        {
+          "path": "assets/optimized/studio/lex-artist-portrait-640.webp",
+          "width": 640,
+          "height": 640,
+          "bytes": 43530
+        },
+        {
+          "path": "assets/optimized/studio/lex-artist-portrait-768.webp",
+          "width": 768,
+          "height": 768,
+          "bytes": 56398
+        },
+        {
+          "path": "assets/optimized/studio/lex-artist-portrait-960.webp",
+          "width": 960,
+          "height": 960,
+          "bytes": 79532
+        },
+        {
+          "path": "assets/optimized/studio/lex-artist-portrait-1080.webp",
+          "width": 1080,
+          "height": 1080,
+          "bytes": 93400
+        },
+        {
+          "path": "assets/optimized/studio/lex-artist-portrait-1254.webp",
+          "width": 1254,
+          "height": 1254,
+          "bytes": 117620
+        }
+      ]
+    },
+    {
+      "id": "mora-artist-portrait",
+      "source": "assets/studio/mora-artist-portrait.jpg",
+      "sourceHash": "13a87ada78ea32e0d886b416d9ae53e412e1ee3b8a4636e3dd37fad62fdeb132",
+      "sourceBytes": 507047,
+      "width": 1254,
+      "height": 1254,
+      "outputDir": "studio",
+      "role": "portrait",
+      "quality": 85,
+      "widths": [
+        320,
+        480,
+        640,
+        768,
+        960,
+        1080,
+        1254
+      ],
+      "sizes": "(max-width: 580px) calc(100vw - 38px), (max-width: 720px) calc(100vw - 58px), (max-width: 800px) calc((100vw - 56px - clamp(16px, 3vw, 36px)) / 2 - 2px), (min-width: 1344px) 600px, calc((100vw - 104px - clamp(16px, 3vw, 36px)) / 2 - 2px)",
+      "src": "assets/optimized/studio/mora-artist-portrait-768.webp",
+      "srcset": "assets/optimized/studio/mora-artist-portrait-320.webp 320w, assets/optimized/studio/mora-artist-portrait-480.webp 480w, assets/optimized/studio/mora-artist-portrait-640.webp 640w, assets/optimized/studio/mora-artist-portrait-768.webp 768w, assets/optimized/studio/mora-artist-portrait-960.webp 960w, assets/optimized/studio/mora-artist-portrait-1080.webp 1080w, assets/optimized/studio/mora-artist-portrait-1254.webp 1254w",
+      "variants": [
+        {
+          "path": "assets/optimized/studio/mora-artist-portrait-320.webp",
+          "width": 320,
+          "height": 320,
+          "bytes": 25470
+        },
+        {
+          "path": "assets/optimized/studio/mora-artist-portrait-480.webp",
+          "width": 480,
+          "height": 480,
+          "bytes": 47544
+        },
+        {
+          "path": "assets/optimized/studio/mora-artist-portrait-640.webp",
+          "width": 640,
+          "height": 640,
+          "bytes": 72870
+        },
+        {
+          "path": "assets/optimized/studio/mora-artist-portrait-768.webp",
+          "width": 768,
+          "height": 768,
+          "bytes": 93984
+        },
+        {
+          "path": "assets/optimized/studio/mora-artist-portrait-960.webp",
+          "width": 960,
+          "height": 960,
+          "bytes": 129548
+        },
+        {
+          "path": "assets/optimized/studio/mora-artist-portrait-1080.webp",
+          "width": 1080,
+          "height": 1080,
+          "bytes": 150060
+        },
+        {
+          "path": "assets/optimized/studio/mora-artist-portrait-1254.webp",
+          "width": 1254,
+          "height": 1254,
+          "bytes": 181176
+        }
+      ]
+    }
+  ]
+}

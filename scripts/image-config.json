@@ -1,0 +1,21 @@
+{
+  "sizesByRole": {
+    "homeHero": "(max-width: 580px) max(100vw, 774px), (max-width: 800px) max(80vw, 820px), max(69vw, 932px)",
+    "album": "(max-width: 580px) calc(100vw - 38px), (max-width: 800px) calc((100vw - 56px - clamp(35.2px, 4.8vw, 64px)) / 3 - 2px), (min-width: 1344px) 390px, calc((100vw - 104px - clamp(35.2px, 4.8vw, 64px)) / 3 - 2px)",
+    "diary": "(max-width: 580px) calc(100vw - 36px), (max-width: 720px) calc(100vw - 56px), (max-width: 800px) calc((100vw - 56px - clamp(32px, 7vw, 96px)) / 2), (min-width: 1344px) 572px, calc((100vw - 104px - clamp(32px, 7vw, 96px)) / 2)",
+    "studioHero": "(max-width: 580px) calc(100vw - 36px), (max-width: 800px) calc(100vw - 56px), min(calc(100vw - 104px), 1240px)",
+    "portrait": "(max-width: 580px) calc(100vw - 38px), (max-width: 720px) calc(100vw - 58px), (max-width: 800px) calc((100vw - 56px - clamp(16px, 3vw, 36px)) / 2 - 2px), (min-width: 1344px) 600px, calc((100vw - 104px - clamp(16px, 3vw, 36px)) / 2 - 2px)"
+  },
+  "images": [
+    {"id":"hero","source":"assets/hero.webp","outputDir":"hero","widths":[480,768,960,1280,1920],"quality":82,"role":"homeHero"},
+    {"id":"mobius","source":"assets/mobius.jpg","outputDir":"albums","widths":[320,480,640,768,900],"quality":82,"role":"album"},
+    {"id":"universe","source":"assets/universe.webp","outputDir":"albums","widths":[320,480,640,768,900],"quality":82,"role":"album"},
+    {"id":"between","source":"assets/between.webp","outputDir":"albums","widths":[320,480,640,768,900],"quality":82,"role":"album"},
+    {"id":"days-between","source":"assets/days-between.jpg","outputDir":"albums","widths":[320,480,640,768,900],"quality":82,"role":"album"},
+    {"id":"encounter","source":"assets/encounter.jpg","outputDir":"albums","widths":[320,480,640,768,900],"quality":82,"role":"album"},
+    {"id":"music-diary","source":"assets/music-diary.jpg","outputDir":"diary","widths":[320,480,720,900,1050],"quality":82,"role":"diary"},
+    {"id":"across-two-worlds","source":"assets/studio/across-two-worlds.jpg","outputDir":"studio","widths":[480,768,960,1080,1280,1670],"quality":82,"role":"studioHero"},
+    {"id":"lex-artist-portrait","source":"assets/studio/lex-artist-portrait.jpg","outputDir":"studio","widths":[320,480,640,768,960,1080,1254],"quality":85,"role":"portrait"},
+    {"id":"mora-artist-portrait","source":"assets/studio/mora-artist-portrait.jpg","outputDir":"studio","widths":[320,480,640,768,960,1080,1254],"quality":85,"role":"portrait"}
+  ]
+}

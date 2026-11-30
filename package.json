@@ -1,0 +1,13 @@
+{
+  "name": "lms2-website",
+  "private": true,
+  "scripts": {
+    "images:optimize": "node scripts/optimize-images.mjs"
+  },
+  "engines": {
+    "node": ">=20.3.0"
+  },
+  "devDependencies": {
+    "sharp": "0.34.5"
+  }
+}

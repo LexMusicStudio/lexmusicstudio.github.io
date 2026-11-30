@@ -259,3 +259,10 @@ languageSelect.addEventListener("change", () => {
     // The current page can still switch languages.
   }
 });
+
+// Root-relative links point to the filesystem root when previewing local HTML.
+if (window.location.protocol === "file:") {
+  document.querySelectorAll('a[href="/"], a[href^="/#"]').forEach((link) => {
+    link.setAttribute("href", "index.html" + link.getAttribute("href").slice(1));
+  });
+}
