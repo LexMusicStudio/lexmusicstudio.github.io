@@ -57,10 +57,9 @@ nav a[aria-current="page"] { color: var(--accent); }
 }
 
 .studio-contact { border-top: 1px solid var(--line); text-align: center; padding-block: clamp(2.5rem, 6vw, 4.5rem); }
-.studio-contact summary { cursor: pointer; margin-top: 1.25rem; }
-.studio-contact summary::-webkit-details-marker { display: none; }
-.studio-contact summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 5px; }
-.studio-contact details p { max-width: 48ch; margin: 1rem auto; color: var(--muted); }
+.wechat-trigger { cursor: pointer; margin-top: 1.25rem; }
+#wechat-dialog h2 { padding-inline: 1.8rem; }
+#wechat-dialog p { max-width: 48ch; margin: 1rem auto; }
 .studio-contact img { width: min(100%, 280px); margin-inline: auto; }
 
 .studio-contact-form { display: grid; gap: 1rem; width: min(100%, 32rem); margin: 1.5rem auto 0; text-align: start; }

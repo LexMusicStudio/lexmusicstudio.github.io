@@ -37,3 +37,12 @@ contactForm.addEventListener("submit", async (event) => {
     contactSubmit.disabled = false;
   }
 });
+
+const wechatTrigger = document.querySelector(".wechat-trigger");
+const wechatDialog = document.querySelector("#wechat-dialog");
+
+wechatTrigger.addEventListener("click", () => wechatDialog.showModal());
+wechatDialog.addEventListener("click", (event) => {
+  if (event.target === wechatDialog) wechatDialog.close();
+});
+wechatDialog.addEventListener("close", () => wechatTrigger.focus());

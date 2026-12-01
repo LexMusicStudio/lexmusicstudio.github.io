@@ -206,12 +206,18 @@
           <p data-contact-state="error" data-copy="contactError" hidden>Your message could not be sent. Please try again or contact us on WeChat.</p>
         </div>
       </form>
-      <details>
-        <summary class="button secondary" data-copy="wechatContact">Contact on WeChat</summary>
-        <p data-copy="wechatInstructions">Scan with WeChat to open the LMS2 Channels profile, then tap Message. On a phone, save the code and open it from WeChat’s scanner.</p>
-        <img src="assets/studio/lms2-wechat-channels.jpg" width="472" height="477"
-          alt="LMS2 WeChat Channels profile code" data-copy-alt="wechatCodeAlt" loading="lazy">
-      </details>
+      <button class="button secondary wechat-trigger" type="button" aria-haspopup="dialog" aria-controls="wechat-dialog" data-copy="wechatContact">Contact on WeChat</button>
+      <dialog id="wechat-dialog" aria-labelledby="wechat-dialog-title">
+        <div class="dialog-inner">
+          <form method="dialog">
+            <button class="dialog-close" autofocus aria-label="Close WeChat contact" data-copy-aria-label="wechatClose">×</button>
+          </form>
+          <h2 id="wechat-dialog-title" data-copy="wechatContact">Contact on WeChat</h2>
+          <p data-copy="wechatInstructions">Scan with WeChat to open the LMS2 Channels profile, then tap Message. On a phone, save the code and open it from WeChat’s scanner.</p>
+          <img src="assets/studio/lms2-wechat-channels.jpg" width="472" height="477"
+            alt="LMS2 WeChat Channels profile code" data-copy-alt="wechatCodeAlt" loading="lazy">
+        </div>
+      </dialog>
     </section>
   </main>
   <footer><div class="wrap footer-row">

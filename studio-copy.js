@@ -1,4 +1,5 @@
 const studioTranslations = {
+  "wechatClose": ["關閉微信聯絡視窗", "关闭微信联系弹窗"],
   "contactEmail": ["你的回覆信箱", "你的回复邮箱"],
   "contactMessage": ["留言", "留言"],
   "contactSend": ["送出留言", "发送留言"],
