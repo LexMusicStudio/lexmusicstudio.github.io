@@ -1,4 +1,17 @@
 const studioTranslations = {
+  "contactEmail": ["你的回覆信箱", "你的回复邮箱"],
+  "contactMessage": ["留言", "留言"],
+  "contactSend": ["送出留言", "发送留言"],
+  "contactSending": ["正在送出留言…", "正在发送留言…"],
+  "contactSuccess": ["留言已送出。", "留言已发送。"],
+  "contactError": ["留言未能送出。請再試一次，或透過微信聯絡。", "留言未能发送。请重试，或通过微信联系。"],
+  "contactTitle": ["聯絡 LMS2", "联系 LMS2"],
+  "wechatContact": ["微信聯絡", "微信联系"],
+  "wechatInstructions": [
+    "用微信掃碼進入 LMS2 視頻號，然後點選「私信」。如果你正在用手機瀏覽，可先儲存圖片，再從微信的「掃一掃」選取圖片。",
+    "用微信扫码进入 LMS2 视频号，然后点击「私信」。如果你正在用手机浏览，可先保存图片，再从微信的「扫一扫」选择图片。"
+  ],
+  "wechatCodeAlt": ["LMS2 微信視頻號名片碼", "LMS2 微信视频号名片码"],
   "moraPortraitAlt": ["LMS2 虛擬 AI 創作夥伴 Mora 的肖像", "LMS2 虚拟 AI 创作伙伴 Mora 的肖像"],
   "lexPortraitAlt": ["LMS2 創辦人暨音樂製作人 Lex Yang 的 AI 輔助肖像", "LMS2 创始人兼音乐制作人 Lex Yang 的 AI 辅助肖像"],
   "shareImageAlt": ["Lex 與 Mora 身處兩個相連創作世界的 AI 生成插畫", "Lex 与 Mora 身处两个相连创作世界的 AI 生成插画"],

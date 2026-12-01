@@ -94,6 +94,7 @@
   <link rel="stylesheet" href="studio.css">
   <script src="studio-copy.js" defer></script>
   <script src="locale.js" defer></script>
+  <script src="studio-contact.js" defer></script>
 </head>
 <body>
   <a class="skip" href="#main" data-copy="skip">Skip to content</a>
@@ -186,6 +187,31 @@
         <a class="button primary" href="/#music" data-copy="exploreMusic">Explore the music</a>
         <a class="button secondary" href="/#listen" data-copy="listen">Listen</a>
       </div>
+    </section>
+    <section class="wrap studio-contact" aria-labelledby="studio-contact-title">
+      <h2 id="studio-contact-title" data-copy="contactTitle">Contact LMS2</h2>
+      <form id="studio-contact-form" class="studio-contact-form" action="https://formspree.io/f/mzerlyjz" method="post">
+        <div class="studio-contact-field">
+          <label for="contact-email" data-copy="contactEmail">Your reply email</label>
+          <input id="contact-email" type="email" name="email" autocomplete="email" required>
+        </div>
+        <div class="studio-contact-field">
+          <label for="contact-message" data-copy="contactMessage">Message</label>
+          <textarea id="contact-message" name="message" rows="5" required></textarea>
+        </div>
+        <button class="button primary" type="submit" data-copy="contactSend">Send message</button>
+        <div class="studio-contact-status" role="status" aria-atomic="true">
+          <p data-contact-state="sending" data-copy="contactSending" hidden>Sending your message…</p>
+          <p data-contact-state="success" data-copy="contactSuccess" hidden>Your message was sent.</p>
+          <p data-contact-state="error" data-copy="contactError" hidden>Your message could not be sent. Please try again or contact us on WeChat.</p>
+        </div>
+      </form>
+      <details>
+        <summary class="button secondary" data-copy="wechatContact">Contact on WeChat</summary>
+        <p data-copy="wechatInstructions">Scan with WeChat to open the LMS2 Channels profile, then tap Message. On a phone, save the code and open it from WeChat’s scanner.</p>
+        <img src="assets/studio/lms2-wechat-channels.jpg" width="472" height="477"
+          alt="LMS2 WeChat Channels profile code" data-copy-alt="wechatCodeAlt" loading="lazy">
+      </details>
     </section>
   </main>
   <footer><div class="wrap footer-row">

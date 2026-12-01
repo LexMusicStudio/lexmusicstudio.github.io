@@ -55,3 +55,26 @@ nav a[aria-current="page"] { color: var(--accent); }
   .studio-intro, .studio-members { grid-template-columns: minmax(0, 1fr); }
   .studio-hero h1 { font-size: clamp(1.5rem, 7.4vw, 4.5rem); }
 }
+
+.studio-contact { border-top: 1px solid var(--line); text-align: center; padding-block: clamp(2.5rem, 6vw, 4.5rem); }
+.studio-contact summary { cursor: pointer; margin-top: 1.25rem; }
+.studio-contact summary::-webkit-details-marker { display: none; }
+.studio-contact summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 5px; }
+.studio-contact details p { max-width: 48ch; margin: 1rem auto; color: var(--muted); }
+.studio-contact img { width: min(100%, 280px); margin-inline: auto; }
+
+.studio-contact-form { display: grid; gap: 1rem; width: min(100%, 32rem); margin: 1.5rem auto 0; text-align: start; }
+.studio-contact-field { display: grid; gap: .35rem; min-width: 0; }
+.studio-contact-field input, .studio-contact-field textarea {
+  width: 100%;
+  padding: .7rem .85rem;
+  border: 1px solid var(--line);
+  border-radius: 4px;
+  background: var(--surface);
+  color: var(--text);
+  font: inherit;
+}
+.studio-contact-field textarea { resize: vertical; }
+.studio-contact-form button { justify-self: start; cursor: pointer; }
+.studio-contact-form button:disabled { opacity: .65; cursor: wait; }
+.studio-contact-status p { margin: 0; color: var(--muted); }
