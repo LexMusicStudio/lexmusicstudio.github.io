@@ -6,7 +6,7 @@ const releases = {
       "如果夢沒有起點，而做夢的人也是夢的一部分呢？《The Möbius Dream》從愛麗絲的奇遇、莊周夢蝶與莫比烏斯環汲取靈感，探索意識、自我與循環經驗。Deep House、Minimal House、Microhouse 與 Techno 成為感知時間與空間的不同方式。重複、細微的節奏變化與不斷演化的音色，讓舞曲律動成為敘事語言。作品不急於給出答案，而是邀請聽眾重新思考觀察者與被觀察者之間的邊界。",
       "如果梦没有起点，而做梦的人也是梦的一部分呢？《The Möbius Dream》从爱丽丝的奇遇、庄周梦蝶与莫比乌斯环汲取灵感，探索意识、自我与循环经验。Deep House、Minimal House、Microhouse 与 Techno 成为感知时间与空间的不同方式。重复、细微的节奏变化与不断演化的音色，让舞曲律动成为叙事语言。作品不急于给出答案，而是邀请听众重新思考观察者与被观察者之间的边界。",
     ],
-    tracks: ["Alice in the Loop", "A Maze Without Walls", "Strawberry Storm", "Once, a Butterfly", "Which Dreamed It?"],
+    tracks: ["Alice in the Loop", "A Maze Without Walls", "Strawberry Storm", "The Muse Effect", "Once, a Butterfly", "Which Dreamed It?"],
   },
   universe: {
     title: "A Universe Within",
@@ -60,6 +60,7 @@ const neteaseTrackIds = {
   "Alice in the Loop": "3467495918",
   "A Maze Without Walls": "3467500679",
   "Strawberry Storm": "3466612850",
+  "The Muse Effect": "3467900244",
   "Once, a Butterfly": "3467505925",
   "Which Dreamed It?": "3467505337",
   "Draw the Line": "3454357389",
@@ -153,8 +154,8 @@ document.addEventListener("click", (event) => {
   neteaseTrigger = link;
   neteaseExternal.href = url.href;
   neteaseFrame.title = document.querySelector("#netease-title").textContent;
-  // The mobile album widget can load without a track list. Use its single-track player instead.
-  const useTrackPicker = kind === "album" && id === "412454438" && matchMedia("(max-width: 580px)").matches;
+  // Use the curated track list so The Muse Effect plays the corrected single.
+  const useTrackPicker = kind === "album" && id === "412454438";
   neteaseTrackLabel.hidden = !useTrackPicker;
   if (useTrackPicker) {
     neteaseTrackSelect.replaceChildren(...releases.mobius.tracks.map((name) => new Option(name, neteaseTrackIds[name])));
