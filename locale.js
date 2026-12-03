@@ -205,7 +205,6 @@ function initialLanguage() {
   } catch {
     // Storage can be blocked by browser settings.
   }
-  if (isStudio) return "en";
   return browserLanguage(navigator.languages?.length ? navigator.languages : [navigator.language || "en"]);
 }
 
