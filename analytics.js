@@ -1,4 +1,5 @@
 const gtmContainerId = "GTM-KD6RMH7L";
+const baiduSiteId = "767e4381572965c03ffb73a61ac2af2d";
 
 async function initializeAnalytics() {
   if (location.origin !== "https://lms2.asia") return null;
@@ -10,16 +11,26 @@ async function initializeAnalytics() {
     });
     if (!response.ok) return null;
     const country = (await response.text()).match(/^loc=([A-Z]{2})$/m)?.[1];
-    // CN is reserved for a future mainland analytics provider.
-    if (!country || country === "CN" || country === "XX") return null;
+    if (!country || country === "XX") return null;
 
     const script = document.createElement("script");
     script.async = true;
+    if (country === "CN") {
+      window._hmt = window._hmt || [];
+      script.src = `https://hm.baidu.com/hm.js?${baiduSiteId}`;
+      document.head.append(script);
+      return (event) => {
+        const label = [event.site_language, event.platform, event.content_type, event.content_id]
+          .filter(Boolean).join("|");
+        window._hmt.push(["_trackEvent", "LMS2", event.event, label]);
+      };
+    }
+
     script.src = `https://www.googletagmanager.com/gtm.js?id=${gtmContainerId}`;
     window.dataLayer = window.dataLayer || [];
     window.dataLayer.push({ "gtm.start": Date.now(), event: "gtm.js" });
     document.head.append(script);
-    return window.dataLayer;
+    return (event) => window.dataLayer.push(event);
   } catch {
     return null;
   }
@@ -29,8 +40,8 @@ const analytics = initializeAnalytics();
 
 function trackAnalytics(name, parameters = {}) {
   const siteLanguage = document.documentElement.lang;
-  void analytics.then((dataLayer) => {
-    dataLayer?.push({
+  void analytics.then((sendEvent) => {
+    sendEvent?.({
       event: name,
       platform: parameters.platform ?? null,
       content_type: parameters.content_type ?? null,
