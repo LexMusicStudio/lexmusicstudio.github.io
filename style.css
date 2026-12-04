@@ -24,8 +24,8 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outlin
 .wordmark { text-decoration: none; font-weight: 800; font-size: 1.66rem; letter-spacing: -.07em; line-height: 1; }
 .wordmark span { color: var(--accent); }
 nav { display: flex; align-items: center; gap: clamp(1rem, 4vw, 2.7rem); }
-nav a, .back-top { text-decoration: none; color: var(--muted); font-size: .9rem; }
-nav a:hover, .back-top:hover { color: var(--text); }
+nav a, .footer-links a { text-decoration: none; color: var(--muted); font-size: .9rem; }
+nav a:hover, .footer-links a:hover { color: var(--text); }
 nav .nav-listen { color: var(--text); border: 1px solid #ffffff40; padding: .45rem 1.05rem; border-radius: 4px; }
 nav .nav-listen:hover { border-color: var(--accent); color: var(--accent); }
 
@@ -74,10 +74,18 @@ h2 { font-size: clamp(2.65rem, 5vw, 4.9rem); margin-bottom: 0; }
 .listen > p:not(.eyebrow) { color: var(--muted); }
 .platforms { display: flex; justify-content: center; gap: .7rem; flex-wrap: wrap; margin-top: 1.5rem; }
 footer { border-top: 1px solid var(--line); }
+.footer-row { flex-wrap: wrap; gap: .35rem 1rem; padding-block: .75rem; }
+.footer-links { display: flex; flex-wrap: wrap; align-items: center; gap: .15rem 1rem; }
+.footer-links a { display: inline-flex; min-height: 36px; align-items: center; }
+.footer-links a[data-copy="socialXiaohongshu"] { color: var(--accent); }
 .footer-row p { color: var(--muted); font-size: .87rem; margin: 0; }
 
 dialog { max-height: min(80vh, 680px); width: min(650px, calc(100% - 2rem)); padding: 0; background: #171c25; color: var(--text); border: 1px solid #ffffff40; border-radius: 6px; box-shadow: 0 16px 65px #0008; }
 dialog::backdrop { background: #080a10c9; }
+#release-dialog { --release-dialog-height: min(80vh, 680px); max-height: var(--release-dialog-height); overflow: hidden; }
+#release-dialog .dialog-inner { max-height: calc(var(--release-dialog-height) - 2px); overflow-y: auto; }
+#release-dialog .dialog-close { z-index: 1; background: #171c25; }
+
 .dialog-inner { position: relative; padding: clamp(1.4rem, 5vw, 2.6rem); }
 .dialog-inner h2 { font-size: clamp(2.2rem, 6vw, 3.5rem); margin-bottom: 1rem; }
 .dialog-inner > p:not(.eyebrow) { color: var(--muted); }

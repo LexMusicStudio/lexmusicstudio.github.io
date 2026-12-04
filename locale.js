@@ -1,4 +1,5 @@
 const translations = {
+  "socialXiaohongshu": ["小紅書", "小红书"],
   "neteaseClose": ["關閉網易雲音樂", "关闭网易云音乐"],
   "neteaseExternal": ["在網易雲音樂開啟", "在网易云音乐打开"],
   "shareImageAlt": ["兩個身影站在金藍交織的天體下方", "两个身影站在金蓝交织的天体下方"],

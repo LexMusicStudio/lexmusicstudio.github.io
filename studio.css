@@ -77,3 +77,20 @@ nav a[aria-current="page"] { color: var(--accent); }
 .studio-contact-form button { justify-self: start; cursor: pointer; }
 .studio-contact-form button:disabled { opacity: .65; cursor: wait; }
 .studio-contact-status p { margin: 0; color: var(--muted); }
+
+.studio-social {
+  border-top: 1px solid var(--line);
+  padding-block: clamp(2.5rem, 6vw, 4.5rem);
+  text-align: center;
+}
+.studio-social-groups {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.5rem;
+  margin-top: 1.5rem;
+}
+.studio-social-groups p { margin-bottom: 0; color: var(--muted); }
+
+@media (max-width: 720px) {
+  .studio-social-groups { grid-template-columns: 1fr; }
+}
