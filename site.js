@@ -181,6 +181,7 @@ document.addEventListener("click", (event) => {
     loadNetEasePlayer(kind, id);
   }
   neteaseDialog.showModal();
+  trackAnalytics("music_player_open", { platform: "netease", content_type: kind, content_id: id });
 });
 
 neteaseDialog.addEventListener("click", (event) => {

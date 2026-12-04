@@ -31,6 +31,7 @@ contactForm.addEventListener("submit", async (event) => {
     }
     contactForm.reset();
     showContactStatus("success");
+    trackAnalytics("contact_form_success");
   } catch {
     showContactStatus("error");
   } finally {
