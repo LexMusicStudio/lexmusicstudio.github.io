@@ -1,9 +1,5 @@
 const studioTranslations = {
   "socialTitle": ["追蹤 LMS2", "关注 LMS2"],
-  "socialMainland": ["中國境內華語", "中国境内华语"],
-  "socialOverseas": ["中國境外華語", "中国境外华语"],
-  "socialEnglish": ["全球英文", "全球英文"],
-  "socialPending": ["連結待補", "链接待补"],
   "wechatClose": ["關閉微信聯絡視窗", "关闭微信联系弹窗"],
   "contactEmail": ["你的回覆信箱", "你的回复邮箱"],
   "contactMessage": ["留言", "留言"],
