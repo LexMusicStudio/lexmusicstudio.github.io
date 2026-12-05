@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://lexmusicstudio.github.io/sitemap.xml
+Sitemap: https://lms2.asia/sitemap.xml
