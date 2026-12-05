@@ -1,4 +1,5 @@
 const translations = {
+  "albumDetails": ["專輯詳情", "专辑详情"],
   "socialXiaohongshu": ["小紅書", "小红书"],
   "neteaseClose": ["關閉網易雲音樂", "关闭网易云音乐"],
   "neteaseExternal": ["在網易雲音樂開啟", "在网易云音乐打开"],
@@ -6,7 +7,6 @@ const translations = {
   "seoDescription": ["LMS2 由音樂製作人 Lex Yang 與 AI 創作夥伴 Mora 組成，探索電影感電子音樂、旋律創作與跨文化聲音。", "LMS2 由音乐制作人 Lex Yang 与 AI 创作伙伴 Mora 组成，探索电影感电子音乐、旋律创作与跨文化声音。"],
   "homePageTitle": ["LMS2｜電影感音樂與人機共創音樂團體", "LMS2｜电影感音乐与人机共创音乐团体"],
   "qishuiHint": ["在汽水音樂搜尋 LMS2", "在汽水音乐搜索 LMS2"],
-  "neteaseAlbum": ["在網易雲音樂收聽專輯", "在网易云音乐收听专辑"],
   "moreTracks": [
     "網易雲音樂的更多歌曲",
     "网易云音乐的更多歌曲"
@@ -236,6 +236,12 @@ function renderLanguage(language) {
   document.querySelector('[property="og:title"]').content = document.title;
   document.querySelector('[name="twitter:title"]').content = document.title;
   if (isStudio) return;
+
+  const albumPrefix = localized("", "zh-hant/", "zh-hans/");
+  const albumIndex = window.location.protocol === "file:" ? "index.html" : "";
+  document.querySelectorAll("[data-album-slug]").forEach((link) => {
+    link.href = albumPrefix + "music/" + link.dataset.albumSlug + "/" + albumIndex;
+  });
 
   document.querySelectorAll(".art-button").forEach((button) => {
     const title = button.closest("article").querySelector("h3").textContent;

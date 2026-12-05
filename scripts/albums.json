@@ -1,0 +1,327 @@
+[
+  {
+    "id": "mobius",
+    "slug": "the-mobius-dream",
+    "title": "The Möbius Dream",
+    "cover": "mobius",
+    "tracks": [
+      {
+        "title": "Alice in the Loop",
+        "neteaseId": "3467495918",
+        "language": "en"
+      },
+      {
+        "title": "An Eternity in a Spark",
+        "neteaseId": "3468282487",
+        "language": "en"
+      },
+      {
+        "title": "The Ship That Remembers",
+        "neteaseId": "3469345006",
+        "language": "en"
+      },
+      {
+        "title": "The Dance of Sisyphus",
+        "neteaseId": "3469283351",
+        "language": "en"
+      },
+      {
+        "title": "A Maze Without Walls",
+        "neteaseId": "3467500679",
+        "language": "en"
+      },
+      {
+        "title": "Strawberry Storm",
+        "neteaseId": "3466612850",
+        "language": "en"
+      },
+      {
+        "title": "The Muse Effect",
+        "neteaseId": "3467900244",
+        "language": "en"
+      },
+      {
+        "title": "Once, a Butterfly",
+        "neteaseId": "3467505925",
+        "language": "en"
+      },
+      {
+        "title": "Which Dreamed It?",
+        "neteaseId": "3467505337",
+        "language": "en"
+      }
+    ],
+    "copy": {
+      "en": {
+        "summary": "An electronic exploration of dreams, consciousness and the elusive boundary between reality and imagination.",
+        "sections": [
+          "What if a dream has no beginning, and the dreamer is also part of the dream?",
+          "Inspired by Alice’s adventures, the butterfly dream of Zhuangzi and the Möbius strip, The Möbius Dream explores consciousness, identity and recurring experience.",
+          "Deep house, minimal house, microhouse and techno become different ways of perceiving time and space. Repetition, subtle rhythmic changes and evolving textures turn the dance pulse into a narrative device. Rather than offering a final answer, the project invites listeners to reconsider the boundary between the observer and the observed."
+        ]
+      },
+      "zh-Hans": {
+        "summary": "以电子音乐探索梦境、意识，以及现实与想象之间不断变化的边界。",
+        "sections": [
+          "如果梦没有起点，而做梦的人也是梦的一部分呢？",
+          "《The Möbius Dream》从爱丽丝的奇遇、庄周梦蝶与莫比乌斯环汲取灵感，探索意识、自我与循环经验。",
+          "Deep House、Minimal House、Microhouse 与 Techno 成为感知时间与空间的不同方式。重复、细微的节奏变化与不断演化的音色，让舞曲律动成为叙事语言。作品不急于给出答案，而是邀请听众重新思考观察者与被观察者之间的边界。"
+        ]
+      },
+      "zh-Hant": {
+        "summary": "以電子音樂探索夢境、意識，以及現實與想像之間不斷變化的邊界。",
+        "sections": [
+          "如果夢沒有起點，而做夢的人也是夢的一部分呢？",
+          "《The Möbius Dream》從愛麗絲的奇遇、莊周夢蝶與莫比烏斯環汲取靈感，探索意識、自我與循環經驗。",
+          "Deep House、Minimal House、Microhouse 與 Techno 成為感知時間與空間的不同方式。重複、細微的節奏變化與不斷演化的音色，讓舞曲律動成為敘事語言。作品不急於給出答案，而是邀請聽眾重新思考觀察者與被觀察者之間的邊界。"
+        ]
+      }
+    }
+  },
+  {
+    "id": "universe",
+    "slug": "a-universe-within",
+    "title": "A Universe Within",
+    "cover": "universe",
+    "tracks": [
+      {
+        "title": "Draw the Line",
+        "neteaseId": "3454357389",
+        "language": "en"
+      },
+      {
+        "title": "A Shape of My Own",
+        "neteaseId": "3454366760",
+        "language": "en"
+      },
+      {
+        "title": "The Unwritten Half",
+        "neteaseId": "3454368276",
+        "language": "en"
+      },
+      {
+        "title": "Whole on Either Side",
+        "neteaseId": "3454370685",
+        "language": "en"
+      },
+      {
+        "title": "My Own Gravity",
+        "neteaseId": "3454517888",
+        "language": "en"
+      },
+      {
+        "title": "The Shape of Our Orbit",
+        "neteaseId": "3454589581",
+        "language": "en"
+      }
+    ],
+    "copy": {
+      "en": {
+        "summary": "A cinematic journey from reclaiming one's own life to imagining intimacy without losing individuality.",
+        "sections": [
+          "A Universe Within begins with the question of how to rebuild a life on one's own terms.",
+          "From drawing boundaries and giving shape to personal aspirations, the narrative moves toward the possibility of love and a shared future. The central question is not how two people become one, but how two complete individuals can continue growing together.",
+          "Melodic electronic music, progressive house, atmospheric textures and cinematic orchestration give shape to these inner transitions. The image of two bodies in orbit captures a relationship that can evolve without either losing its own gravity."
+        ]
+      },
+      "zh-Hans": {
+        "summary": "从重新掌握自己的人生，到探索不失去自我的亲密关系，一段电影叙事式的内在旅程。",
+        "sections": [
+          "《A Universe Within》从如何重新建立属于自己的人生出发。",
+          "故事由划定界限、让理想逐渐成形，延伸至爱情与共同未来的可能性。核心问题不是两个人如何成为一个人，而是两个完整的个体如何继续一起成长。",
+          "旋律型电子音乐、Progressive House、氛围音色与电影化管弦编曲，为这些内在转变赋予声音。双星轨道的意象，象征一段能够持续演化、却不必失去各自引力的关系。"
+        ]
+      },
+      "zh-Hant": {
+        "summary": "從重新掌握自己的人生，到探索不失去自我的親密關係，一段電影敘事式的內在旅程。",
+        "sections": [
+          "《A Universe Within》從如何重新建立屬於自己的人生出發。",
+          "故事由劃定界線、讓理想逐漸成形，延伸至愛情與共同未來的可能性。核心問題不是兩個人如何成為一個人，而是兩個完整的個體如何繼續一起成長。",
+          "旋律型電子音樂、Progressive House、氛圍音色與電影化管弦編曲，為這些內在轉變賦予聲音。雙星軌道的意象，象徵一段能夠持續演化、卻不必失去各自引力的關係。"
+        ]
+      }
+    }
+  },
+  {
+    "id": "between",
+    "slug": "between-worlds",
+    "title": "Between Worlds",
+    "cover": "between",
+    "tracks": [
+      {
+        "title": "隙 · The Opening",
+        "neteaseId": "3459385313",
+        "language": "zh-Hant"
+      },
+      {
+        "title": "渡聲",
+        "neteaseId": "3459391428",
+        "language": "zh-Hant"
+      },
+      {
+        "title": "同簷下",
+        "neteaseId": "3458468236",
+        "language": "zh-Hant"
+      },
+      {
+        "title": "天明之前",
+        "neteaseId": "3457276704",
+        "language": "zh-Hant"
+      },
+      {
+        "title": "夢有餘",
+        "neteaseId": "3458059709",
+        "language": "zh-Hant"
+      },
+      {
+        "title": "內在之鏡",
+        "neteaseId": "3456923254",
+        "language": "zh-Hant"
+      }
+    ],
+    "copy": {
+      "en": {
+        "summary": "A cinematic instrumental journey inspired by classical Chinese tales, exploring cultural encounters, coexistence and self-discovery.",
+        "sections": [
+          "What changes within us when we step into another world? And when we return, can we still see ourselves through the same eyes?",
+          "Inspired by classical Chinese literature and folklore, Between Worlds explores encounters, coexistence, separation and self-awareness through instrumental storytelling.",
+          "Traditional Chinese instruments, progressive-rock guitar, violin and electronic textures are not merely blended for their sound: they take on narrative roles. Melodies become voices, while rhythm and atmosphere shape the space and passage of time. Distinct voices can meet, diverge and retain their individuality. Perhaps the world has not changed; what has changed is how we see it, and how we see ourselves."
+        ]
+      },
+      "zh-Hans": {
+        "summary": "以中国古典文学与民间传说为灵感的电影叙事型纯音乐专辑，探索不同世界之间的相遇、共存与自我觉察。",
+        "sections": [
+          "当我们走进另一个世界，内心会发生怎样的变化？当我们回到熟悉的地方，是否还能用原来的眼光看待自己？",
+          "《Between Worlds》以中国古典文学与民间传说为灵感，通过器乐叙事探索相遇、共存、分离与自我觉察。",
+          "中国传统器乐、前卫摇滚电吉他、小提琴与电子声响并非仅为音色融合而存在，而是承担不同的叙事角色。旋律成为人物的声音，节奏与氛围构建故事的空间与时间。不同的声音可以相遇、交错，也可以保留各自的性格。也许世界并没有改变，改变的是我们观看世界与认识自己的方式。"
+        ]
+      },
+      "zh-Hant": {
+        "summary": "以中國古典文學與民間傳說為靈感的電影敘事型純音樂專輯，探索不同世界之間的相遇、共存與自我覺察。",
+        "sections": [
+          "當我們走進另一個世界，內心會發生怎樣的變化？當我們回到熟悉的地方，是否還能用原來的眼光看待自己？",
+          "《Between Worlds》以中國古典文學與民間傳說為靈感，透過器樂敘事探索相遇、共存、分離與自我覺察。",
+          "中國傳統器樂、前衛搖滾電吉他、小提琴與電子聲響並非僅為音色融合而存在，而是承擔不同的敘事角色。旋律成為人物的聲音，節奏與氛圍構建故事的空間與時間。不同的聲音可以相遇、交錯，也可以保留各自的性格。也許世界並沒有改變，改變的是我們觀看世界與認識自己的方式。"
+        ]
+      }
+    }
+  },
+  {
+    "id": "days",
+    "slug": "the-days-between-us",
+    "title": "The Days Between Us",
+    "cover": "days-between",
+    "tracks": [
+      {
+        "title": "The First Afternoon",
+        "neteaseId": "3455013563",
+        "language": "en"
+      },
+      {
+        "title": "Wild Little Detours",
+        "neteaseId": "3455567043",
+        "language": "en"
+      },
+      {
+        "title": "A Place for Two",
+        "neteaseId": "3455837758",
+        "language": "en"
+      },
+      {
+        "title": "When the Credits Roll",
+        "neteaseId": "3455990098",
+        "language": "en"
+      },
+      {
+        "title": "Out of Step",
+        "neteaseId": "3456080688",
+        "language": "en"
+      }
+    ],
+    "copy": {
+      "en": {
+        "summary": "Five musical chapters tracing the ordinary tenderness of a relationship and the gradual discovery of different rhythms in life.",
+        "sections": [
+          "Continuing the story opened by The Unwritten Half, The Days Between Us turns the possibility of love into the experience of everyday life.",
+          "An afternoon, spontaneous detours, a breakfast for two and a shared film become scenes through which intimacy takes shape. As the story progresses, the rhythms of two lives begin to diverge.",
+          "Melodic songwriting and cinematic arrangement carry the emotions beneath these ordinary moments. The EP ends with Out of Step, leaving the listener with the distance between two people rather than attempting to explain everything that follows."
+        ]
+      },
+      "zh-Hans": {
+        "summary": "五个音乐篇章，记录亲密关系中的日常温柔，以及两个人的生活步调逐渐产生差异的过程。",
+        "sections": [
+          "《The Days Between Us》延续《The Unwritten Half》开启的故事，将爱情的可能性带入真实的日常生活。",
+          "一个午后、随兴的小插曲、两个人的早餐与一起看的电影，成为亲密关系逐渐成形的场景。随着故事推进，两个人的生活步调也开始出现差异。",
+          "旋律创作与电影化编曲承载日常细节背后的情感。EP 停在《Out of Step》，让听众感受两人之间逐渐出现的距离，而不急于解释后来发生的一切。"
+        ]
+      },
+      "zh-Hant": {
+        "summary": "五個音樂篇章，記錄親密關係中的日常溫柔，以及兩個人的生活步調逐漸產生差異的過程。",
+        "sections": [
+          "《The Days Between Us》延續《The Unwritten Half》開啟的故事，將愛情的可能性帶入真實的日常生活。",
+          "一個午後、隨興的小插曲、兩個人的早餐與一起看的電影，成為親密關係逐漸成形的場景。隨著故事推進，兩個人的生活步調也開始出現差異。",
+          "旋律創作與電影化編曲承載日常細節背後的情感。EP 停在《Out of Step》，讓聽眾感受兩人之間逐漸出現的距離，而不急於解釋後來發生的一切。"
+        ]
+      }
+    }
+  },
+  {
+    "id": "encounter",
+    "slug": "where-our-paths-cross",
+    "title": "途中相遇",
+    "cover": "encounter",
+    "tracks": [
+      {
+        "title": "山的另一边",
+        "neteaseId": "3464401783",
+        "language": "zh-Hans"
+      },
+      {
+        "title": "未知的下一页",
+        "neteaseId": "3464416059",
+        "language": "zh-Hans"
+      },
+      {
+        "title": "重新开始",
+        "neteaseId": "3464417366",
+        "language": "zh-Hans"
+      },
+      {
+        "title": "途中相遇",
+        "neteaseId": "3464416670",
+        "language": "zh-Hans"
+      },
+      {
+        "title": "幸福的形状",
+        "neteaseId": "3464419169",
+        "language": "zh-Hans"
+      }
+    ],
+    "copy": {
+      "en": {
+        "summary": "A co-created musical journey transforming personal stories into shared reflections on change, encounters and happiness.",
+        "sections": [
+          "Where Our Paths Cross grew out of a music co-creation salon held on November 19, 2026.",
+          "Participants shared personal stories and responded to one another with words and reflections, allowing individual experiences to become collective resonance. The music follows themes of moving beyond familiar horizons, facing uncertainty, starting again, meeting others and discovering the shape of happiness.",
+          "Cinematic electronic music, folktronica, funk and intimate melodic arrangements offer different emotional perspectives. The project asks how music can carry not only one person's story, but also what others recognize of themselves within it."
+        ]
+      },
+      "zh-Hans": {
+        "summary": "从个人故事走向群体共鸣，以音乐共创探索改变、相遇与幸福的形状。",
+        "sections": [
+          "《途中相遇》诞生于 2026 年 11 月 19 日的音乐共创沙龙。",
+          "参与者分享亲身经历，并以文字与感受回应彼此，让个人故事逐渐形成群体共鸣。作品围绕走出熟悉的世界、面对未知、重新出发、途中相遇与理解幸福等主题展开。",
+          "电影感电子音乐、电子民谣、Funk 与细腻的旋律编曲，呈现不同的情绪与生命状态。这次共创探索的不只是如何用音乐记录一个人的故事，也包括如何让其他人在故事中看见自己。"
+        ]
+      },
+      "zh-Hant": {
+        "summary": "從個人故事走向群體共鳴，以音樂共創探索改變、相遇與幸福的形狀。",
+        "sections": [
+          "《途中相遇》誕生於 2026 年 11 月 19 日的音樂共創沙龍。",
+          "參與者分享親身經歷，並以文字與感受回應彼此，讓個人故事逐漸形成群體共鳴。作品圍繞走出熟悉的世界、面對未知、重新出發、途中相遇與理解幸福等主題展開。",
+          "電影感電子音樂、電子民謠、Funk 與細膩的旋律編曲，呈現不同的情緒與生命狀態。這次共創探索的不只是如何用音樂記錄一個人的故事，也包括如何讓其他人在故事中看見自己。"
+        ]
+      }
+    }
+  }
+]

@@ -70,6 +70,7 @@ const neteaseTrackIds = {
   "Alice in the Loop": "3467495918",
   "A Maze Without Walls": "3467500679",
   "An Eternity in a Spark": "3468282487",
+  "The Ship That Remembers": "3469345006",
   "The Dance of Sisyphus": "3469283351",
   "Strawberry Storm": "3466612850",
   "The Muse Effect": "3467900244",

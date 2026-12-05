@@ -2,7 +2,8 @@
   "name": "lms2-website",
   "private": true,
   "scripts": {
-    "images:optimize": "node scripts/optimize-images.mjs"
+    "images:optimize": "node scripts/optimize-images.mjs",
+    "albums:build": "node scripts/build-albums.mjs"
   },
   "engines": {
     "node": ">=20.3.0"
