@@ -6,46 +6,55 @@
     "cover": "mobius",
     "tracks": [
       {
+        "key": "track-01",
         "title": "Alice in the Loop",
         "neteaseId": "3467495918",
         "language": "en"
       },
       {
+        "key": "track-02",
         "title": "An Eternity in a Spark",
         "neteaseId": "3468282487",
         "language": "en"
       },
       {
+        "key": "track-03",
         "title": "The Ship That Remembers",
         "neteaseId": "3469345006",
         "language": "en"
       },
       {
+        "key": "track-04",
         "title": "The Dance of Sisyphus",
         "neteaseId": "3469283351",
         "language": "en"
       },
       {
+        "key": "track-05",
         "title": "A Maze Without Walls",
         "neteaseId": "3467500679",
         "language": "en"
       },
       {
+        "key": "track-06",
         "title": "Strawberry Storm",
         "neteaseId": "3466612850",
         "language": "en"
       },
       {
+        "key": "track-07",
         "title": "The Muse Effect",
         "neteaseId": "3467900244",
         "language": "en"
       },
       {
+        "key": "track-08",
         "title": "Once, a Butterfly",
         "neteaseId": "3467505925",
         "language": "en"
       },
       {
+        "key": "track-09",
         "title": "Which Dreamed It?",
         "neteaseId": "3467505337",
         "language": "en"
@@ -85,31 +94,37 @@
     "cover": "universe",
     "tracks": [
       {
+        "key": "track-01",
         "title": "Draw the Line",
         "neteaseId": "3454357389",
         "language": "en"
       },
       {
+        "key": "track-02",
         "title": "A Shape of My Own",
         "neteaseId": "3454366760",
         "language": "en"
       },
       {
+        "key": "track-03",
         "title": "The Unwritten Half",
         "neteaseId": "3454368276",
         "language": "en"
       },
       {
+        "key": "track-04",
         "title": "Whole on Either Side",
         "neteaseId": "3454370685",
         "language": "en"
       },
       {
+        "key": "track-05",
         "title": "My Own Gravity",
         "neteaseId": "3454517888",
         "language": "en"
       },
       {
+        "key": "track-06",
         "title": "The Shape of Our Orbit",
         "neteaseId": "3454589581",
         "language": "en"
@@ -149,31 +164,37 @@
     "cover": "between",
     "tracks": [
       {
+        "key": "track-01",
         "title": "隙 · The Opening",
         "neteaseId": "3459385313",
         "language": "zh-Hant"
       },
       {
+        "key": "track-02",
         "title": "渡聲",
         "neteaseId": "3459391428",
         "language": "zh-Hant"
       },
       {
+        "key": "track-03",
         "title": "同簷下",
         "neteaseId": "3458468236",
         "language": "zh-Hant"
       },
       {
+        "key": "track-04",
         "title": "天明之前",
         "neteaseId": "3457276704",
         "language": "zh-Hant"
       },
       {
+        "key": "track-05",
         "title": "夢有餘",
         "neteaseId": "3458059709",
         "language": "zh-Hant"
       },
       {
+        "key": "track-06",
         "title": "內在之鏡",
         "neteaseId": "3456923254",
         "language": "zh-Hant"
@@ -213,26 +234,31 @@
     "cover": "days-between",
     "tracks": [
       {
+        "key": "track-01",
         "title": "The First Afternoon",
         "neteaseId": "3455013563",
         "language": "en"
       },
       {
+        "key": "track-02",
         "title": "Wild Little Detours",
         "neteaseId": "3455567043",
         "language": "en"
       },
       {
+        "key": "track-03",
         "title": "A Place for Two",
         "neteaseId": "3455837758",
         "language": "en"
       },
       {
+        "key": "track-04",
         "title": "When the Credits Roll",
         "neteaseId": "3455990098",
         "language": "en"
       },
       {
+        "key": "track-05",
         "title": "Out of Step",
         "neteaseId": "3456080688",
         "language": "en"
@@ -272,26 +298,31 @@
     "cover": "encounter",
     "tracks": [
       {
+        "key": "track-01",
         "title": "山的另一边",
         "neteaseId": "3464401783",
         "language": "zh-Hans"
       },
       {
+        "key": "track-02",
         "title": "未知的下一页",
         "neteaseId": "3464416059",
         "language": "zh-Hans"
       },
       {
+        "key": "track-03",
         "title": "重新开始",
         "neteaseId": "3464417366",
         "language": "zh-Hans"
       },
       {
+        "key": "track-04",
         "title": "途中相遇",
         "neteaseId": "3464416670",
         "language": "zh-Hans"
       },
       {
+        "key": "track-05",
         "title": "幸福的形状",
         "neteaseId": "3464419169",
         "language": "zh-Hans"

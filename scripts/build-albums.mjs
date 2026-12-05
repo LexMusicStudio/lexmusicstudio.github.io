@@ -15,10 +15,12 @@ const localeCodes = Object.keys(languages);
 const slugPattern = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
 const slugs = new Set();
 for (const album of albums) {
-  if (!slugPattern.test(album.slug) || slugs.has(album.slug) || !album.title?.trim()
+  // Track keys are permanent anchors. Reordering tracks only changes their position.
+  const trackKeys = new Set(album.tracks.map(({ key }) => key));
+  if (trackKeys.size !== album.tracks.length || !slugPattern.test(album.slug) || slugs.has(album.slug) || !album.title?.trim()
     || !manifest.images.some((image) => image.id === album.cover)
-    || !album.tracks.length || album.tracks.some(({ title, neteaseId, language }) =>
-      !title?.trim() || !localeCodes.includes(language) || (neteaseId !== null && !/^\d+$/.test(neteaseId)))) {
+    || !album.tracks.length || album.tracks.some(({ key, title, neteaseId, language }) =>
+      !/^track-[a-z0-9]+(?:-[a-z0-9]+)*$/.test(key) || !title?.trim() || !localeCodes.includes(language) || (neteaseId !== null && !/^\d+$/.test(neteaseId)))) {
     throw new Error(`Invalid album, artwork or track information for ${album.slug}`);
   }
   slugs.add(album.slug);
@@ -35,7 +37,8 @@ async function writeAlbumPage(album, language, labels) {
   const copy = album.copy[language];
   const relativeRoot = "../".repeat(route(album, language).split("/").length - 1);
   const url = origin + "/" + route(album, language);
-  const title = `${escape(album.title)} · ${labels.album} | LMS2`;
+  const pageName = `${album.title} · ${labels.album} | LMS2`;
+  const title = escape(pageName);
   const description = escape(copy.summary);
   const image = origin + "/" + cover.source;
   const alt = escape(language === "en" ? `${labels.art} ${album.title}` : `《${album.title}》${labels.art}`);
@@ -50,12 +53,66 @@ async function writeAlbumPage(album, language, labels) {
           </section>`).join("\n");
   const otherAlbums = albums.filter(({ slug }) => slug !== album.slug).map((other) =>
     `        <li><a href="${relativeRoot}${route(other, language)}">${escape(other.title)}</a></li>`).join("\n");
-  const tracks = album.tracks.map(({ title, neteaseId, language: trackLanguage }) => {
+  const tracks = album.tracks.map(({ key, title, neteaseId, language: trackLanguage }) => {
     const name = escape(title);
     return neteaseId
-      ? `          <li><a lang="${trackLanguage}" href="https://music.163.com/#/song?id=${neteaseId}" target="_blank" rel="noopener noreferrer" data-copy="netease">${name}</a></li>`
-      : `          <li><span lang="${trackLanguage}">${name}</span> <small class="album-track-pending">${labels.pending}</small></li>`;
+      ? `          <li id="${key}"><a lang="${trackLanguage}" href="https://music.163.com/#/song?id=${neteaseId}" target="_blank" rel="noopener noreferrer" data-copy="netease">${name}</a></li>`
+      : `          <li id="${key}"><span lang="${trackLanguage}">${name}</span> <small class="album-track-pending">${labels.pending}</small></li>`;
   }).join("\n");
+  const albumUrl = origin + "/" + route(album, "en");
+  const albumId = albumUrl + "#album";
+  const breadcrumbs = [
+    { name: labels.home, item: origin + "/" },
+    { name: labels.music, item: origin + "/#music" },
+    { name: album.title, item: url },
+  ];
+  const structuredData = {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebPage",
+        "@id": url + "#webpage",
+        url,
+        name: pageName,
+        description: copy.summary,
+        inLanguage: language,
+        isPartOf: { "@id": origin + "/#website" },
+        mainEntity: { "@id": albumId },
+        breadcrumb: { "@id": url + "#breadcrumb" },
+      },
+      {
+        "@type": "MusicAlbum",
+        "@id": albumId,
+        name: album.title,
+        url: albumUrl,
+        image,
+        byArtist: { "@id": origin + "/#lms2" },
+        numTracks: album.tracks.length,
+        track: {
+          "@type": "ItemList",
+          itemListElement: album.tracks.map(({ key, title }, index) => ({
+            "@type": "ListItem",
+            position: index + 1,
+            item: {
+              "@type": "MusicRecording",
+              "@id": albumUrl + "#" + key,
+              name: title,
+            },
+          })),
+        },
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": url + "#breadcrumb",
+        itemListElement: breadcrumbs.map((breadcrumb, index) => ({
+          "@type": "ListItem",
+          position: index + 1,
+          ...breadcrumb,
+        })),
+      },
+    ],
+  };
+  const jsonLd = JSON.stringify(structuredData, null, 2).replaceAll("<", "\\u003c");
   const html = `<!doctype html>
 <html lang="${language}">
 <head>
@@ -79,6 +136,9 @@ ${alternatives}
   <meta name="twitter:description" content="${description}">
   <meta name="twitter:image" content="${image}">
   <meta name="twitter:image:alt" content="${alt}">
+  <script type="application/ld+json">
+${jsonLd}
+  </script>
   <link rel="icon" href="${relativeRoot}assets/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="${relativeRoot}style.css">
   <link rel="stylesheet" href="${relativeRoot}album.css">
@@ -113,7 +173,7 @@ ${languageNav}
 ${otherAlbums}
       </ul>
     </nav>
-    <article class="album-overview">
+    <article class="album-overview" id="album">
       <img class="album-cover" src="${relativeRoot}${cover.src}"
         srcset="${cover.variants.map(({ path, width }) => `${relativeRoot}${path} ${width}w`).join(", ")}"
         sizes="(max-width: 580px) calc(100vw - 36px), (max-width: 720px) calc(100vw - 56px), min(36vw, 420px)"
