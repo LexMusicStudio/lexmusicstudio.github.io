@@ -195,7 +195,7 @@
         <a class="button secondary" href="https://xhslink.cn/o/76zVu92qAet" target="_blank" rel="noopener noreferrer" data-copy="socialXiaohongshu">Xiaohongshu</a>
       </div>
     </section>
-    <section class="wrap studio-contact" aria-labelledby="studio-contact-title">
+    <section id="contact" class="wrap studio-contact" aria-labelledby="studio-contact-title">
       <h2 id="studio-contact-title" data-copy="contactTitle">Contact LMS2</h2>
       <form id="studio-contact-form" class="studio-contact-form" action="https://formspree.io/f/mzerlyjz" method="post">
         <div class="studio-contact-field">
@@ -210,9 +210,13 @@
         <div class="studio-contact-status" role="status" aria-atomic="true">
           <p data-contact-state="sending" data-copy="contactSending" hidden>Sending your message…</p>
           <p data-contact-state="success" data-copy="contactSuccess" hidden>Your message was sent.</p>
-          <p data-contact-state="error" data-copy="contactError" hidden>Your message could not be sent. Please try again or contact us on WeChat.</p>
+          <p data-contact-state="error" data-copy="contactError" hidden>Your message could not be sent. Please try again or contact us by email or on WeChat.</p>
         </div>
       </form>
+      <p class="studio-contact-email">
+        <span data-copy="contactDirect">Email LMS2 at</span>
+        <a href="mailto:contact@lms2.asia">contact@lms2.asia</a>
+      </p>
       <button class="button secondary wechat-trigger" type="button" aria-haspopup="dialog" aria-controls="wechat-dialog" data-copy="wechatContact">Contact on WeChat</button>
       <dialog id="wechat-dialog" aria-labelledby="wechat-dialog-title">
         <div class="dialog-inner">
@@ -232,6 +236,7 @@
     <p>© 2026 LMS2 · Lex Yang</p>
     <div class="footer-links">
       <a href="https://xhslink.cn/o/76zVu92qAet" target="_blank" rel="noopener noreferrer" data-copy="socialXiaohongshu">Xiaohongshu</a>
+      <a href="#contact" data-copy="contactNav">Contact</a>
       <a class="back-top" href="#main" data-copy="backToTop">Back to top</a>
     </div>
   </div></footer>

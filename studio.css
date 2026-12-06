@@ -57,7 +57,9 @@ nav a[aria-current="page"] { color: var(--accent); }
 }
 
 .studio-contact { border-top: 1px solid var(--line); text-align: center; padding-block: clamp(2.5rem, 6vw, 4.5rem); }
-.wechat-trigger { cursor: pointer; margin-top: 1.25rem; }
+.studio-contact-email { margin: 1.5rem 0 .75rem; color: var(--muted); }
+.studio-contact-email a { color: var(--accent); }
+.wechat-trigger { cursor: pointer; }
 #wechat-dialog h2 { padding-inline: 1.8rem; }
 #wechat-dialog p { max-width: 48ch; margin: 1rem auto; }
 .studio-contact img { width: min(100%, 280px); margin-inline: auto; }

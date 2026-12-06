@@ -5,9 +5,9 @@ const albums = JSON.parse(await readFile(new URL("./albums.json", import.meta.ur
 const manifest = JSON.parse(await readFile(new URL("assets/optimized/manifest.json", root)));
 const origin = "https://lms2.asia";
 const languages = {
-  en: { prefix: "", name: "English", home: "Home", music: "Music", studio: "Studio", album: "Album", nav: "Main navigation", skip: "Skip to content", breadcrumb: "Breadcrumb", language: "Language", tracks: "Tracks", otherAlbums: "Other albums", headings: ["Creative question", "Story", "Sound"], art: "Album cover for", pending: "Listening link pending" },
-  "zh-Hans": { prefix: "zh-hans/", name: "简体中文", home: "首页", music: "音乐作品", studio: "工作室", album: "专辑", nav: "主导航", skip: "跳转到主要内容", breadcrumb: "页面位置", language: "语言", tracks: "曲目", otherAlbums: "其他专辑", headings: ["创作命题", "叙事概念", "音乐语言"], art: "专辑封面", pending: "收听链接待补" },
-  "zh-Hant": { prefix: "zh-hant/", name: "繁體中文", home: "首頁", music: "音樂作品", studio: "工作室", album: "專輯", nav: "主要導覽", skip: "跳至主要內容", breadcrumb: "頁面位置", language: "語言", tracks: "曲目", otherAlbums: "其他專輯", headings: ["創作命題", "敘事概念", "音樂語言"], art: "專輯封面", pending: "收聽連結待補" },
+  en: { prefix: "", name: "English", contact: "Contact", home: "Home", music: "Music", studio: "Studio", album: "Album", nav: "Main navigation", skip: "Skip to content", breadcrumb: "Breadcrumb", language: "Language", tracks: "Tracks", otherAlbums: "Other albums", headings: ["Creative question", "Story", "Sound"], art: "Album cover for", pending: "Listening link pending" },
+  "zh-Hans": { prefix: "zh-hans/", name: "简体中文", contact: "联系", home: "首页", music: "音乐作品", studio: "工作室", album: "专辑", nav: "主导航", skip: "跳转到主要内容", breadcrumb: "页面位置", language: "语言", tracks: "曲目", otherAlbums: "其他专辑", headings: ["创作命题", "叙事概念", "音乐语言"], art: "专辑封面", pending: "收听链接待补" },
+  "zh-Hant": { prefix: "zh-hant/", name: "繁體中文", contact: "聯絡", home: "首頁", music: "音樂作品", studio: "工作室", album: "專輯", nav: "主要導覽", skip: "跳至主要內容", breadcrumb: "頁面位置", language: "語言", tracks: "曲目", otherAlbums: "其他專輯", headings: ["創作命題", "敘事概念", "音樂語言"], art: "專輯封面", pending: "收聽連結待補" },
 };
 const route = (album, language) => `${languages[language].prefix}music/${album.slug}/`;
 const escape = (text) => text.replaceAll("&", "&amp;").replaceAll("<", "&lt;").replaceAll(">", "&gt;").replaceAll('"', "&quot;");
@@ -195,6 +195,7 @@ ${tracks}
     <a class="wordmark" href="${relativeRoot}" aria-label="LMS2 · ${labels.home}">LMS<span>2</span></a>
     <p>© 2026 LMS2 · Lex Yang</p>
     <div class="footer-links">
+      <a href="${relativeRoot}studio.html#contact">${labels.contact}</a>
       <a href="https://xhslink.cn/o/76zVu92qAet" target="_blank" rel="noopener noreferrer" data-copy="socialXiaohongshu">${language === "en" ? "Xiaohongshu" : language === "zh-Hans" ? "小红书" : "小紅書"}</a>
     </div>
   </div></footer>

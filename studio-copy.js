@@ -6,7 +6,8 @@ const studioTranslations = {
   "contactSend": ["送出留言", "发送留言"],
   "contactSending": ["正在送出留言…", "正在发送留言…"],
   "contactSuccess": ["留言已送出。", "留言已发送。"],
-  "contactError": ["留言未能送出。請再試一次，或透過微信聯絡。", "留言未能发送。请重试，或通过微信联系。"],
+  "contactDirect": ["官方信箱", "官方邮箱"],
+  "contactError": ["留言未能送出。請再試一次，或透過電子郵件或微信聯絡。", "留言未能发送。请重试，或通过电子邮件或微信联系。"],
   "contactTitle": ["聯絡 LMS2", "联系 LMS2"],
   "wechatContact": ["微信聯絡", "微信联系"],
   "wechatInstructions": [

@@ -1,4 +1,5 @@
 const translations = {
+  "contactNav": ["聯絡", "联系"],
   "albumDetails": ["專輯詳情", "专辑详情"],
   "socialXiaohongshu": ["小紅書", "小红书"],
   "neteaseClose": ["關閉網易雲音樂", "关闭网易云音乐"],
