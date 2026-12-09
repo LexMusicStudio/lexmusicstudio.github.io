@@ -1,4 +1,5 @@
 const translations = {
+  "diaryArchive": ["查看音樂日記典藏", "查看音乐日记归档"],
   "contactNav": ["聯絡", "联系"],
   "albumDetails": ["專輯詳情", "专辑详情"],
   "socialXiaohongshu": ["小紅書", "小红书"],
@@ -240,6 +241,7 @@ function renderLanguage(language) {
 
   const albumPrefix = localized("", "zh-hant/", "zh-hans/");
   const albumIndex = window.location.protocol === "file:" ? "index.html" : "";
+  document.querySelector("[data-diary-archive]").href = albumPrefix + "diary/" + albumIndex;
   document.querySelectorAll("[data-album-slug]").forEach((link) => {
     link.href = albumPrefix + "music/" + link.dataset.albumSlug + "/" + albumIndex;
   });

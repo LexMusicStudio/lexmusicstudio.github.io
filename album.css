@@ -23,3 +23,8 @@
 .album-directory ul { display: flex; flex-wrap: wrap; gap: .4rem .65rem; margin: 0; padding: 0; list-style: none; }
 .album-directory a { display: block; padding: .55rem .75rem; border: 1px solid var(--line); border-radius: 6px; }
 .album-directory a:hover, .album-directory a:focus-visible { color: var(--accent); border-color: var(--accent); }
+
+.diary-archive { max-width: 54rem; }
+.diary-archive > section { margin-top: 2rem; }
+.diary-archive time { color: var(--muted); margin-inline-end: .5rem; }
+.diary-archive .diary-tracks a { display: flex; gap: .5rem 1rem; flex-wrap: wrap; }

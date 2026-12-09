@@ -1,3 +1,4 @@
+import { buildDiary } from "./build-diary.mjs";
 import { mkdir, readFile, writeFile } from "node:fs/promises";
 
 const root = new URL("../", import.meta.url);
@@ -213,7 +214,8 @@ for (const album of albums) {
   }
 }
 
-const pages = ["/", "/studio.html", ...albums.flatMap((album) => localeCodes.map((code) => "/" + route(album, code)))];
+const diaryPages = await buildDiary({ root, origin, languages, escape });
+const pages = [...diaryPages, "/", "/studio.html", ...albums.flatMap((album) => localeCodes.map((code) => "/" + route(album, code)))];
 const urls = pages.map((page) => `  <url><loc>${origin}${page}</loc></url>`).join("\n");
 await writeFile(new URL("sitemap.xml", root), `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
